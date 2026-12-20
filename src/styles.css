@@ -97,11 +97,24 @@ input[type="number"], input[type="text"], select, .select-trigger, .select-menu 
 .select-menu {
   position: absolute;
   z-index: 5;
-  left: 0; right: 0;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: 4px;
   background: #0b1320;
   border: 1px solid var(--cyan);
   max-height: 280px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.select-menu input {
+  flex: 0 0 auto;
+}
+.select-list {
+  flex: 1 1 auto;
   overflow: auto;
+  -webkit-overflow-scrolling: touch;
 }
 .select-list button {
   width: 100%;
@@ -112,6 +125,7 @@ input[type="number"], input[type="text"], select, .select-trigger, .select-menu 
   padding: 8px;
   display: flex;
   flex-direction: column;
+  touch-action: manipulation;
 }
 .select-list button.active, .chip.on, .primary { background: rgba(61, 224, 255, 0.16); border-color: var(--cyan); }
 
