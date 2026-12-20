@@ -1,0 +1,1563 @@
+{
+  "meta": {
+    "game": "スーパーロボット大戦F完結編",
+    "platform": "PlayStation (PS1)",
+    "primarySource": "第三避難所 (PS版F完結編)",
+    "secondarySource": "スパロボFの調査 (xrea)"
+  },
+  "terrainAdaptation": {
+    "individual": {
+      "A": 4,
+      "B": 3,
+      "C": 2,
+      "D": 1,
+      "-": 0
+    },
+    "combinedBySum": {
+      "8": {
+        "grade": "A",
+        "multiplier": 1.2
+      },
+      "7": {
+        "grade": "B",
+        "multiplier": 1.0
+      },
+      "6": {
+        "grade": "B",
+        "multiplier": 1.0
+      },
+      "5": {
+        "grade": "C",
+        "multiplier": 0.8
+      },
+      "4": {
+        "grade": "C",
+        "multiplier": 0.8
+      },
+      "3": {
+        "grade": "D",
+        "multiplier": 0.6
+      },
+      "2": {
+        "grade": "D",
+        "multiplier": 0.6
+      },
+      "1": {
+        "grade": "E",
+        "multiplier": 0.0
+      },
+      "0": {
+        "grade": "E",
+        "multiplier": 0.0
+      }
+    },
+    "zeroForcesE": true,
+    "weapon": {
+      "A": 1.0,
+      "B": 0.7,
+      "C": 0.4,
+      "D": 0.4,
+      "-": 0.0
+    },
+    "weaponDashFixedDamage": 10,
+    "terrainReferenceRule": {
+      "melee": "defender",
+      "ranged": "attacker",
+      "melee_ranged": "attacker"
+    }
+  },
+  "terrainEffects": [
+    {
+      "name": "平原",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "丘",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "斜面",
+      "damageReduction": 5,
+      "hitReduction": 5,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "林",
+      "damageReduction": 15,
+      "hitReduction": 10,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "森",
+      "damageReduction": 20,
+      "hitReduction": 20,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "山",
+      "damageReduction": 30,
+      "hitReduction": 30,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "砂地",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "荒地",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "低木",
+      "damageReduction": 5,
+      "hitReduction": 5,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "岩",
+      "damageReduction": 0,
+      "hitReduction": 5,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "ガケ",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "砂漠",
+      "damageReduction": 5,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "池",
+      "damageReduction": 5,
+      "hitReduction": 5,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "川",
+      "damageReduction": 5,
+      "hitReduction": 5,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "湖",
+      "damageReduction": 5,
+      "hitReduction": 5,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "海",
+      "damageReduction": 5,
+      "hitReduction": 5,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "深海",
+      "damageReduction": 25,
+      "hitReduction": 25,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "道路",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "橋",
+      "damageReduction": 0,
+      "hitReduction": 5,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "ミラー",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "街",
+      "damageReduction": 25,
+      "hitReduction": 25,
+      "hpRecovery": 0,
+      "enRecovery": 10
+    },
+    {
+      "name": "高層ビル",
+      "damageReduction": 25,
+      "hitReduction": 25,
+      "hpRecovery": 0,
+      "enRecovery": 10
+    },
+    {
+      "name": "電力供給ビル",
+      "damageReduction": 25,
+      "hitReduction": 25,
+      "hpRecovery": 0,
+      "enRecovery": 10
+    },
+    {
+      "name": "床",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "壁",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "MSトレーラー",
+      "damageReduction": 0,
+      "hitReduction": 5,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "エネルギータンク",
+      "damageReduction": 0,
+      "hitReduction": 5,
+      "hpRecovery": 20,
+      "enRecovery": 10
+    },
+    {
+      "name": "進入不可",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "宇宙空間",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "暗礁空域",
+      "damageReduction": 20,
+      "hitReduction": 20,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "残がい",
+      "damageReduction": 20,
+      "hitReduction": 20,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "コロニー",
+      "damageReduction": 20,
+      "hitReduction": 20,
+      "hpRecovery": 10,
+      "enRecovery": 10
+    },
+    {
+      "name": "地球",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "ルナツー",
+      "damageReduction": 30,
+      "hitReduction": 30,
+      "hpRecovery": 10,
+      "enRecovery": 10
+    },
+    {
+      "name": "光子力研究所",
+      "damageReduction": 30,
+      "hitReduction": 30,
+      "hpRecovery": 20,
+      "enRecovery": 20
+    },
+    {
+      "name": "新早乙女研究所",
+      "damageReduction": 30,
+      "hitReduction": 30,
+      "hpRecovery": 20,
+      "enRecovery": 20
+    },
+    {
+      "name": "南原コネクション",
+      "damageReduction": 30,
+      "hitReduction": 30,
+      "hpRecovery": 20,
+      "enRecovery": 20
+    },
+    {
+      "name": "軍事基地",
+      "damageReduction": 30,
+      "hitReduction": 30,
+      "hpRecovery": 20,
+      "enRecovery": 20
+    },
+    {
+      "name": "中継施設",
+      "damageReduction": 30,
+      "hitReduction": 30,
+      "hpRecovery": 20,
+      "enRecovery": 20
+    },
+    {
+      "name": "国会議事堂",
+      "damageReduction": 25,
+      "hitReduction": 25,
+      "hpRecovery": 0,
+      "enRecovery": 10
+    },
+    {
+      "name": "打ち上げ基地",
+      "damageReduction": 30,
+      "hitReduction": 30,
+      "hpRecovery": 20,
+      "enRecovery": 20
+    },
+    {
+      "name": "打ち上げ基地",
+      "damageReduction": 20,
+      "hitReduction": 20,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "自爆解除装置",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "一本杉",
+      "damageReduction": 5,
+      "hitReduction": 5,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "被爆跡",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "ギアナ高地",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "ギアナ高地・川",
+      "damageReduction": 0,
+      "hitReduction": 5,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "ギアナ高地・滝",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "ギアナ高地・空中",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "トレーズの屋敷",
+      "damageReduction": 25,
+      "hitReduction": 25,
+      "hpRecovery": 0,
+      "enRecovery": 10
+    },
+    {
+      "name": "月面都市",
+      "damageReduction": 25,
+      "hitReduction": 25,
+      "hpRecovery": 10,
+      "enRecovery": 10
+    },
+    {
+      "name": "月面",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "月の海",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "月の残がい",
+      "damageReduction": 20,
+      "hitReduction": 20,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "月",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "クレーター",
+      "damageReduction": 30,
+      "hitReduction": 30,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "クレパス",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "コロニーレーザー",
+      "damageReduction": 20,
+      "hitReduction": 20,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "コロニーミラー",
+      "damageReduction": 15,
+      "hitReduction": 15,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "ラビアンローズ",
+      "damageReduction": 30,
+      "hitReduction": 30,
+      "hpRecovery": 30,
+      "enRecovery": 30
+    },
+    {
+      "name": "ア・バオア・クー",
+      "damageReduction": 30,
+      "hitReduction": 30,
+      "hpRecovery": 10,
+      "enRecovery": 10
+    },
+    {
+      "name": "アクシズ",
+      "damageReduction": 30,
+      "hitReduction": 30,
+      "hpRecovery": 10,
+      "enRecovery": 10
+    },
+    {
+      "name": "ソロモン",
+      "damageReduction": 30,
+      "hitReduction": 30,
+      "hpRecovery": 10,
+      "enRecovery": 10
+    },
+    {
+      "name": "ダイモス",
+      "damageReduction": 25,
+      "hitReduction": 25,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "フォヴォス",
+      "damageReduction": 25,
+      "hitReduction": 25,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "土星",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "火星",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "火星基地",
+      "damageReduction": 30,
+      "hitReduction": 30,
+      "hpRecovery": 20,
+      "enRecovery": 20
+    },
+    {
+      "name": "火星・岩1",
+      "damageReduction": 5,
+      "hitReduction": 5,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "火星・岩2",
+      "damageReduction": 0,
+      "hitReduction": 5,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "火星・ガケ1",
+      "damageReduction": 15,
+      "hitReduction": 15,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "火星・ガケ2",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "火星の荒地",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    },
+    {
+      "name": "火星のクレパス",
+      "damageReduction": 0,
+      "hitReduction": 0,
+      "hpRecovery": 0,
+      "enRecovery": 0
+    }
+  ],
+  "sizeModifiers": {
+    "S": 0.8,
+    "M": 1.0,
+    "L": 1.2,
+    "LL": 1.4,
+    "??": 0.1
+  },
+  "morale": {
+    "base": 100,
+    "min": 50,
+    "max": 150,
+    "onKill": 4,
+    "onAllyKillOther": 1,
+    "onHit": 1,
+    "onDodge": 0,
+    "onResupply": -10,
+    "onAllyKilledByPersonality": {
+      "超強気": 2,
+      "強気": 1,
+      "普通": 0,
+      "弱気": -1
+    }
+  },
+  "unitUpgrades": {
+    "maxStage": 10,
+    "hpCap": 65000,
+    "stages": {
+      "hp": {
+        "increments": [
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200
+        ],
+        "total": 2000
+      },
+      "en": {
+        "increments": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "total": 150
+      },
+      "mobility": {
+        "increments": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          10,
+          10,
+          10,
+          10,
+          15
+        ],
+        "total": 80
+      },
+      "armor": {
+        "increments": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          150,
+          150,
+          150,
+          150,
+          200
+        ],
+        "total": 1300
+      },
+      "limit": {
+        "increments": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "total": 150
+      }
+    },
+    "fullUpgradeBonuses": [
+      {
+        "id": "terrain_a",
+        "label": "任意地形適応→A"
+      },
+      {
+        "id": "move_1",
+        "label": "移動力+1",
+        "move": 1
+      },
+      {
+        "id": "hp_2000",
+        "label": "HP+2000",
+        "hp": 2000
+      },
+      {
+        "id": "en_150",
+        "label": "EN+150",
+        "en": 150
+      },
+      {
+        "id": "mobility_20",
+        "label": "運動性+20",
+        "mobility": 20
+      },
+      {
+        "id": "armor_500",
+        "label": "装甲+500",
+        "armor": 500
+      }
+    ]
+  },
+  "weaponUpgrades": {
+    "maxStage": 10,
+    "grades": {
+      "A": {
+        "increments": [
+          100,
+          100,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          200,
+          200
+        ],
+        "costs": [
+          2000,
+          4000,
+          6000,
+          8000,
+          10000,
+          14000,
+          26000,
+          35000,
+          40000,
+          45000
+        ],
+        "totalGain": 1500,
+        "totalCost": 190000
+      },
+      "B": {
+        "increments": [
+          100,
+          100,
+          150,
+          150,
+          150,
+          150,
+          200,
+          200,
+          200,
+          200
+        ],
+        "costs": [
+          3000,
+          6000,
+          9000,
+          12000,
+          15000,
+          20000,
+          32000,
+          43000,
+          50000,
+          50000
+        ],
+        "totalGain": 1600,
+        "totalCost": 240000
+      },
+      "C": {
+        "increments": [
+          100,
+          100,
+          150,
+          150,
+          150,
+          150,
+          200,
+          200,
+          200,
+          300
+        ],
+        "costs": [
+          4000,
+          8000,
+          12000,
+          16000,
+          20000,
+          24000,
+          38000,
+          45000,
+          55000,
+          65000
+        ],
+        "totalGain": 1700,
+        "totalCost": 287000
+      },
+      "D": {
+        "increments": [
+          100,
+          100,
+          150,
+          150,
+          200,
+          200,
+          200,
+          200,
+          300,
+          300
+        ],
+        "costs": [
+          5000,
+          10000,
+          15000,
+          20000,
+          25000,
+          35000,
+          50000,
+          60000,
+          70000,
+          80000
+        ],
+        "totalGain": 1900,
+        "totalCost": 370000
+      }
+    }
+  },
+  "spirits": [
+    {
+      "id": "valor",
+      "name": "熱血",
+      "spCost": 40,
+      "battleRelevant": true,
+      "damageMultiplier": 2.0,
+      "exclusiveWith": [
+        "soul"
+      ]
+    },
+    {
+      "id": "soul",
+      "name": "魂",
+      "spCost": 60,
+      "battleRelevant": true,
+      "damageMultiplier": 3.0,
+      "exclusiveWith": [
+        "valor"
+      ]
+    },
+    {
+      "id": "strike",
+      "name": "必中",
+      "spCost": 25,
+      "battleRelevant": true,
+      "guaranteedHit": true
+    },
+    {
+      "id": "focus",
+      "name": "集中",
+      "spCost": 15,
+      "battleRelevant": true,
+      "hitBonus": 30,
+      "evadeBonus": 30
+    },
+    {
+      "id": "flash",
+      "name": "ひらめき",
+      "spCost": 15,
+      "battleRelevant": true,
+      "guaranteedEvade": true,
+      "overridesStrike": true
+    },
+    {
+      "id": "iron_wall",
+      "name": "鉄壁",
+      "spCost": 30,
+      "battleRelevant": true,
+      "armorMultiplier": 2.0
+    },
+    {
+      "id": "substitute",
+      "name": "みがわり",
+      "spCost": 35,
+      "battleRelevant": true,
+      "absorbsAllyHit": true
+    },
+    {
+      "id": "miracle",
+      "name": "奇跡",
+      "spCost": 100,
+      "battleRelevant": true,
+      "grants": [
+        "accel",
+        "spirit_x3",
+        "luck",
+        "super_guts",
+        "strike",
+        "flash",
+        "soul"
+      ]
+    },
+    {
+      "id": "spirit",
+      "name": "気合",
+      "spCost": 40,
+      "battleRelevant": true,
+      "moraleDelta": 10
+    },
+    {
+      "id": "rouse",
+      "name": "激励",
+      "spCost": 70,
+      "battleRelevant": true,
+      "moraleDelta": 10,
+      "target": "ally"
+    },
+    {
+      "id": "exhaust",
+      "name": "脱力",
+      "spCost": 50,
+      "battleRelevant": true,
+      "moraleDelta": -10,
+      "target": "enemy"
+    },
+    {
+      "id": "disrupt",
+      "name": "かく乱",
+      "spCost": 70,
+      "battleRelevant": true,
+      "enemyHitMultiplier": 0.5,
+      "ineffectiveVsStrike": true
+    },
+    {
+      "id": "mercy",
+      "name": "てかげん",
+      "spCost": 10,
+      "battleRelevant": true,
+      "leave10HpIfHigherSkill": true
+    },
+    {
+      "id": "self_destruct",
+      "name": "自爆",
+      "spCost": 1,
+      "battleRelevant": true
+    },
+    {
+      "id": "accel",
+      "name": "加速",
+      "spCost": 10,
+      "battleRelevant": false,
+      "moveBonus": 3
+    },
+    {
+      "id": "guts",
+      "name": "根性",
+      "spCost": 20,
+      "battleRelevant": false,
+      "healHpPct": 30
+    },
+    {
+      "id": "super_guts",
+      "name": "ド根性",
+      "spCost": 40,
+      "battleRelevant": false,
+      "healHpPct": 100
+    },
+    {
+      "id": "gain",
+      "name": "努力",
+      "spCost": 20,
+      "battleRelevant": false,
+      "expMultiplier": 2.0
+    },
+    {
+      "id": "luck",
+      "name": "幸運",
+      "spCost": 45,
+      "battleRelevant": false,
+      "fundsMultiplier": 2.0
+    },
+    {
+      "id": "trust",
+      "name": "信頼",
+      "spCost": 30,
+      "battleRelevant": false,
+      "healHpPct": 30,
+      "target": "ally"
+    },
+    {
+      "id": "friendship",
+      "name": "友情",
+      "spCost": 70,
+      "battleRelevant": false,
+      "healHpPct": 50,
+      "target": "all_allies"
+    },
+    {
+      "id": "love",
+      "name": "愛",
+      "spCost": 90,
+      "battleRelevant": false,
+      "healHpPct": 100,
+      "target": "all_allies"
+    },
+    {
+      "id": "zeal",
+      "name": "覚醒",
+      "spCost": 60,
+      "battleRelevant": false,
+      "extraAction": true
+    },
+    {
+      "id": "enable",
+      "name": "再動",
+      "spCost": 90,
+      "battleRelevant": false,
+      "extraAction": true,
+      "target": "ally"
+    },
+    {
+      "id": "stealth",
+      "name": "隠れ身",
+      "spCost": 60,
+      "battleRelevant": false
+    },
+    {
+      "id": "resupply",
+      "name": "補給",
+      "spCost": 65,
+      "battleRelevant": false,
+      "moraleDelta": -10,
+      "restoreEnAmmo": true
+    },
+    {
+      "id": "provoke",
+      "name": "挑発",
+      "spCost": 35,
+      "battleRelevant": false
+    },
+    {
+      "id": "scan",
+      "name": "偵察",
+      "spCost": 1,
+      "battleRelevant": false
+    },
+    {
+      "id": "revive",
+      "name": "復活",
+      "spCost": 120,
+      "battleRelevant": false
+    },
+    {
+      "id": "dream",
+      "name": "夢",
+      "spCost": 0,
+      "battleRelevant": false
+    }
+  ],
+  "parts": [
+    {
+      "id": "booster",
+      "name": "ブースター",
+      "move": 1
+    },
+    {
+      "id": "mega_booster",
+      "name": "メガブースター",
+      "move": 2
+    },
+    {
+      "id": "psycho_frame",
+      "name": "サイコフレーム",
+      "mobility": 15,
+      "limit": 30
+    },
+    {
+      "id": "biosensor",
+      "name": "バイオセンサー",
+      "mobility": 10,
+      "limit": 15
+    },
+    {
+      "id": "apogee_motor",
+      "name": "アポジモーター",
+      "move": 1,
+      "mobility": 5
+    },
+    {
+      "id": "magnet_coating",
+      "name": "マグネットコーティング",
+      "mobility": 5,
+      "limit": 20
+    },
+    {
+      "id": "chobham_armor",
+      "name": "チョバムアーマー",
+      "hp": 500,
+      "armor": 150
+    },
+    {
+      "id": "hybrid_armor",
+      "name": "ハイブリッドアーマー",
+      "hp": 800,
+      "armor": 200
+    },
+    {
+      "id": "chogokin_z",
+      "name": "超合金Z",
+      "hp": 1000,
+      "armor": 300
+    },
+    {
+      "id": "chogokin_new_z",
+      "name": "超合金ニューZ",
+      "hp": 1500,
+      "armor": 400
+    },
+    {
+      "id": "fatima",
+      "name": "ファティマ",
+      "move": 2,
+      "mobility": 20,
+      "limit": 30
+    },
+    {
+      "id": "beam_coating_part",
+      "name": "ビームコーティング",
+      "grantsAbility": "beam_coat"
+    },
+    {
+      "id": "minovsky_craft",
+      "name": "ミノフスキークラフト",
+      "grantsMoveType": "空陸",
+      "grantsAirAdaptation": "A"
+    },
+    {
+      "id": "high_perf_radar",
+      "name": "高性能レーダー",
+      "rangeBonus": 1,
+      "excludesMapAndRange1": true,
+      "stackable": true
+    },
+    {
+      "id": "repair_kit",
+      "name": "リペアキット",
+      "consumable": true,
+      "healHp": 2000
+    },
+    {
+      "id": "repair_kit_s",
+      "name": "リペアキットS",
+      "consumable": true,
+      "healHpFull": true
+    },
+    {
+      "id": "propellant_tank",
+      "name": "プロペラントタンク",
+      "consumable": true,
+      "healEn": 50
+    },
+    {
+      "id": "propellant_tank_s",
+      "name": "プロペラントタンクS",
+      "consumable": true,
+      "healEn": 200
+    }
+  ],
+  "skills": {
+    "NT": {
+      "name": "ニュータイプ",
+      "levels": {
+        "1": {
+          "hit": 10,
+          "evade": 10,
+          "funnelRange": 0
+        },
+        "2": {
+          "hit": 15,
+          "evade": 15,
+          "funnelRange": 0
+        },
+        "3": {
+          "hit": 20,
+          "evade": 20,
+          "funnelRange": 0
+        },
+        "4": {
+          "hit": 25,
+          "evade": 25,
+          "funnelRange": 0
+        },
+        "5": {
+          "hit": 30,
+          "evade": 30,
+          "funnelRange": 0
+        },
+        "6": {
+          "hit": 35,
+          "evade": 35,
+          "funnelRange": 0
+        },
+        "7": {
+          "hit": 38,
+          "evade": 38,
+          "funnelRange": 1
+        },
+        "8": {
+          "hit": 40,
+          "evade": 40,
+          "funnelRange": 1
+        },
+        "9": {
+          "hit": 43,
+          "evade": 43,
+          "funnelRange": 2
+        }
+      }
+    },
+    "enhanced_human": {
+      "name": "強化人間",
+      "sameAs": "NT"
+    },
+    "aura_battler": {
+      "name": "聖戦士",
+      "levels": {
+        "1": {
+          "evade": 10,
+          "hyperAuraSlashBonus": 200
+        },
+        "2": {
+          "evade": 15,
+          "hyperAuraSlashBonus": 400
+        },
+        "3": {
+          "evade": 20,
+          "hyperAuraSlashBonus": 600
+        },
+        "4": {
+          "evade": 25,
+          "hyperAuraSlashBonus": 800
+        },
+        "5": {
+          "evade": 30,
+          "hyperAuraSlashBonus": 1000
+        },
+        "6": {
+          "evade": 35,
+          "hyperAuraSlashBonus": 1200
+        },
+        "7": {
+          "evade": 38,
+          "hyperAuraSlashBonus": 1300
+        },
+        "8": {
+          "evade": 40,
+          "hyperAuraSlashBonus": 1400
+        },
+        "9": {
+          "evade": 43,
+          "hyperAuraSlashBonus": 1500
+        }
+      }
+    },
+    "cut": {
+      "name": "切り払い",
+      "formula": "level / 16",
+      "lv9Bug100Pct": true,
+      "probabilities": {
+        "1": 0.0625,
+        "2": 0.125,
+        "3": 0.1875,
+        "4": 0.25,
+        "5": 0.3125,
+        "6": 0.375,
+        "7": 0.4375,
+        "8": 0.5,
+        "9": 1.0
+      },
+      "requiresUnitAbility": "can_cut",
+      "activatesOn": {
+        "counter": true,
+        "defend": true,
+        "evade": true,
+        "cannotCounter": false
+      }
+    },
+    "shield_defense": {
+      "name": "シールド防御",
+      "formula": "level / 16",
+      "damageMultiplier": 0.5,
+      "lv9BugOneSixteenth": true,
+      "probabilities": {
+        "1": 0.0625,
+        "2": 0.125,
+        "3": 0.1875,
+        "4": 0.25,
+        "5": 0.3125,
+        "6": 0.375,
+        "7": 0.4375,
+        "8": 0.5,
+        "9": 0.0625
+      },
+      "requiresUnitAbility": "shield",
+      "activatesOn": {
+        "counter": true,
+        "defend": false,
+        "evade": true,
+        "cannotCounter": false
+      }
+    },
+    "bunshin": {
+      "name": "分身",
+      "minMorale": 130,
+      "hitMultiplier": 0.5,
+      "activatesOn": {
+        "counter": true,
+        "defend": false,
+        "evade": false,
+        "cannotCounter": true
+      },
+      "note": "PS1 第三避難所 records 分身 active when unable to counter; SS disassembly records inactive."
+    },
+    "potential": {
+      "name": "底力",
+      "hpThresholdRatio": 0.125,
+      "hitBonus": 10,
+      "evadeBonus": 10,
+      "critBonus": 50
+    },
+    "meikyo_shisui": {
+      "name": "明鏡止水",
+      "minMorale": 130,
+      "pilotStatBonus": {
+        "melee": 10,
+        "ranged": 10,
+        "hit": 10,
+        "evade": 10,
+        "reaction": 10,
+        "skill": 10
+      },
+      "unitStatBonus": {
+        "mobility": 10,
+        "limit": 10
+      },
+      "persistsAfterMoraleDrop": true
+    },
+    "guts": {
+      "name": "ガッツ",
+      "reducedSpiritCosts": {
+        "gain": 15,
+        "guts": 15,
+        "super_guts": 30
+      }
+    },
+    "sync_rate": {
+      "name": "シンクロ率",
+      "appliesTo": [
+        "melee",
+        "ranged",
+        "hit",
+        "evade"
+      ],
+      "formula": "(stat / 100) * (100 + (syncRate - 50) / 2)"
+    }
+  },
+  "barriers": {
+    "priorityOrder": [
+      "at_field",
+      "aura_barrier",
+      "i_field",
+      "beam_coat"
+    ],
+    "items": {
+      "beam_coat": {
+        "name": "ビームコート",
+        "type": "reduction",
+        "reduction": 1000,
+        "threshold": null,
+        "enCost": 5,
+        "beamOnly": true
+      },
+      "i_field": {
+        "name": "Iフィールド",
+        "type": "nullify_threshold",
+        "threshold": 2000,
+        "reduction": 0,
+        "enCost": 5,
+        "beamOnly": true
+      },
+      "aura_barrier": {
+        "name": "オーラバリア",
+        "type": "nullify_threshold",
+        "threshold": 3000,
+        "reduction": 0,
+        "enCost": 5,
+        "beamOnly": true
+      },
+      "at_field": {
+        "name": "ATフィールド",
+        "type": "nullify_threshold",
+        "threshold": 4000,
+        "reduction": 0,
+        "enCost": 0,
+        "beamOnly": false,
+        "neutralizedBySameAbilityInMelee": true
+      }
+    }
+  },
+  "trustBonusLevels": {
+    "1": {
+      "range": 1,
+      "pct": 5
+    },
+    "2": {
+      "range": 1,
+      "pct": 10
+    },
+    "3": {
+      "range": 2,
+      "pct": 10
+    },
+    "4": {
+      "range": 2,
+      "pct": 15
+    },
+    "5": {
+      "range": 2,
+      "pct": 20
+    },
+    "6": {
+      "range": 3,
+      "pct": 20
+    },
+    "7": {
+      "range": 3,
+      "pct": 25
+    },
+    "8": {
+      "range": 3,
+      "pct": 30
+    },
+    "9": {
+      "range": 3,
+      "pct": 35
+    }
+  },
+  "verificationCases": [
+    {
+      "id": "amuro_f91_vs_quin_mantha",
+      "source": "第三避難所 srwffinal_unit005.html (PS1 Scenario 66)",
+      "description": "Lv55 Amuro in F91 fires VSBR (4500, beam) at Quin Mantha (I-field, armor 4200). Verifies I-field >2000 deals full unreduced damage.",
+      "attacker": {
+        "pilotName": "アムロ＝レイ",
+        "unitName": "F91",
+        "weaponName": "ヴェスバー",
+        "weaponAttack": 4500,
+        "weaponCategory": "ranged",
+        "weaponIsBeam": true,
+        "weaponTerrainGrade": "A",
+        "pilotAttackStat": 219,
+        "combinedTerrainGrade": "A",
+        "morale": 100
+      },
+      "defender": {
+        "unitName": "クィン・マンサ",
+        "armor": 4200,
+        "combinedTerrainGrade": "A",
+        "morale": 100,
+        "terrainDamageReduction": 0,
+        "abilities": [
+          "i_field"
+        ]
+      },
+      "expected": {
+        "attackPower": 11826,
+        "defensePower": 5040,
+        "damage": 6786,
+        "barrierBlocked": false,
+        "tolerance": 1
+      }
+    },
+    {
+      "id": "dc_zaku3_vs_nu_gundam",
+      "source": "第三避難所 srwffinal_unit005.html (PS1)",
+      "description": "Lv55 DC強化兵 in Zaku III fires Mega Particle Cannon (2700, beam) at νガンダム (I-field, armor 1200). Verifies ally I-field >2000 deals full unreduced damage.",
+      "attacker": {
+        "pilotName": "DC強化兵",
+        "unitName": "ザクIII",
+        "weaponName": "メガ粒子砲",
+        "weaponAttack": 2700,
+        "weaponCategory": "ranged",
+        "weaponIsBeam": true,
+        "weaponTerrainGrade": "A",
+        "pilotAttackStat": 204,
+        "combinedTerrainGrade": "A",
+        "morale": 100
+      },
+      "defender": {
+        "unitName": "νガンダム",
+        "armor": 1200,
+        "combinedTerrainGrade": "A",
+        "morale": 100,
+        "terrainDamageReduction": 0,
+        "abilities": [
+          "i_field",
+          "shield"
+        ]
+      },
+      "expected": {
+        "attackPower": 6609,
+        "defensePower": 1440,
+        "damage": 5169,
+        "barrierBlocked": false,
+        "tolerance": 1
+      }
+    },
+    {
+      "id": "shinji_eva01_vs_asshimar",
+      "source": "第三避難所 srwffinal_pilot001.html (PS1)",
+      "description": "Lv31 Shinji (sync 80%, melee 172) in Eva-01 uses Progressive Knife (2800) vs Asshimar (armor 1700) on plains. Verifies EVA sync rate formula.",
+      "attacker": {
+        "pilotName": "碇シンジ",
+        "unitName": "エヴァ初号機",
+        "weaponName": "プログレッシブ・ナイフ",
+        "weaponAttack": 2800,
+        "weaponCategory": "melee",
+        "weaponIsBeam": false,
+        "weaponTerrainGrade": "A",
+        "pilotAttackStat": 172,
+        "syncRate": 80,
+        "combinedTerrainGrade": "A",
+        "morale": 100
+      },
+      "defender": {
+        "unitName": "アッシマー",
+        "armor": 1700,
+        "combinedTerrainGrade": "A",
+        "morale": 100,
+        "terrainDamageReduction": 0,
+        "abilities": []
+      },
+      "expected": {
+        "syncAdjustedAttackStat": 197.8,
+        "attackPower": 6646,
+        "defensePower": 2040,
+        "damage": 4606,
+        "tolerance": 1
+      }
+    }
+  ]
+}
