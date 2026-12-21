@@ -160,6 +160,65 @@ input[type="number"], input[type="text"], select, .select-trigger, .select-menu 
 .histogram div { display: grid; grid-template-columns: 64px 1fr 40px; gap: 8px; align-items: center; margin: 4px 0; }
 .histogram i { display: block; height: 8px; background: var(--cyan); }
 
+.battle-scene { margin-bottom: 14px; }
+.battle-scene-warn {
+  background: #5a2a00;
+  border: 1px solid #c87820;
+  color: #ffe0b0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  font-size: 13px;
+  line-height: 1.45;
+}
+.battle-scene-warn strong { color: #ffd080; }
+.battle-scene-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.battle-tag {
+  display: inline-block;
+  background: #4a2233;
+  color: #fcc;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  border: 1px solid #6a3344;
+}
+.battle-tag.ok { background: #163528; color: #9fec; border-color: #2a5540; }
+.battle-scene-layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: flex-start;
+}
+.battle-scene-stage { flex: 0 1 100%; max-width: 100%; min-width: 0; }
+.battle-scene-canvas {
+  display: block;
+  width: min(480px, 100%);
+  height: auto;
+  aspect-ratio: 4 / 3;
+  image-rendering: pixelated;
+  background: #203040;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+.battle-scene-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+.battle-scene-controls .primary,
+.battle-scene-controls .chip { width: auto; flex: 1 1 auto; min-width: 72px; touch-action: manipulation; }
+.battle-scene-meta { flex: 1 1 240px; font-size: 13px; min-width: 0; }
+.battle-scene-facts {
+  margin: 8px 0;
+  padding-left: 18px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.battle-scene-predict { margin-top: 8px; }
+.battle-scene-hint { margin-top: 8px; font-size: 12px; }
+.battle-scene-sim h3 { margin-top: 8px; }
+
 @media (max-width: 1100px) {
   .layout { grid-template-columns: 1fr; }
   .hero { flex-direction: column; }

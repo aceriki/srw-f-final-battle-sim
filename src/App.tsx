@@ -7,6 +7,7 @@ import { monteCarlo, simulateOnce } from './engine/simulate'
 import type { EdgeCaseConfig, MonteCarloResult, SingleSimResult } from './engine/types'
 import { DEFAULT_EDGE_CASES } from './engine/types'
 import { SidePanel } from './ui/SidePanel'
+import { BattleSceneView } from './ui/BattleSceneView'
 
 const PRESET_LABELS: Record<string, string> = {
   amuro_f91_vs_quin_mantha: '验证：アムロ F91 vs クィン・マンサ',
@@ -100,6 +101,16 @@ export default function App() {
           ))}
         </div>
       </section>
+
+      <BattleSceneView
+        attackerUnitId={attacker.unitId}
+        attackerPilotId={attacker.pilotId}
+        defenderUnitId={defender.unitId}
+        defenderPilotId={defender.pilotId}
+        weaponId={attacker.weaponId}
+        attack={attack}
+        sim={sim}
+      />
 
       <div className="layout">
         <SidePanel
