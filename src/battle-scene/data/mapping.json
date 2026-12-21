@@ -1,0 +1,57 @@
+{
+  "method": "EXE unit record field グラフィック (u16 LE at money_off-0x12) equals C_ROBOT index directly",
+  "evidence": [
+    "robottable.html: グラフィック field distinct from unit order (\"ユニットの並びとは若干違う\")",
+    "νガンダム num=9 graphic=9; C_ROBOT[9] visually ν Gundam; C_ROBOT[8] is G-Fortress fighter",
+    "Ｇーフォートレス num=8 graphic=8 == fighter at idx 8",
+    "ガンダム num=1 graphic=1; C_ROBOT[0] pixel-identical to C_ROBOT[1]",
+    "ザクⅢ num=337 graphic=334 (table-confirmed; SD art reads Gundam-like to vision model — crest/fin ambiguity)",
+    "エヴァ初号機 num=233 graphic=223; マジンカイザー num=217 graphic=206"
+  ],
+  "examples": {
+    "ガンダム": {
+      "db_num": 1,
+      "c_robot": 1,
+      "graphic": 1
+    },
+    "Ｇーフォートレス": {
+      "db_num": 8,
+      "c_robot": 8,
+      "graphic": 8
+    },
+    "νガンダム": {
+      "db_num": 9,
+      "c_robot": 9,
+      "graphic": 9
+    },
+    "マジンカイザー": {
+      "db_num": 217,
+      "c_robot": 206,
+      "graphic": 206
+    },
+    "エヴァ初号機": {
+      "db_num": 233,
+      "c_robot": 223,
+      "graphic": 223
+    },
+    "ザクⅢ": {
+      "db_num": 337,
+      "c_robot": 334,
+      "graphic": 334
+    },
+    "ザクⅢ改": {
+      "db_num": 338,
+      "c_robot": 335,
+      "graphic": 335
+    }
+  },
+  "faces": {
+    "status": "FACE.BIN has 342 entries (40x40). pilot.json has no face-id field. Pilot records / face index table in EXE not yet located (アムロ SJIS not in SLPS_019.24). Demo faces are heuristic index tries, not confirmed pilot mapping."
+  },
+  "backgrounds": {
+    "status": "F_BBACK.BIN: 176 absolute u32 offsets, each block has header + bk01 chunk. Pixel codec still open after raw-palette and PS-LZSS attempts (noise). Converter supports SS decompress path not yet ported. Prototype uses labeled placeholder BG. EFFECT images are cut-in/FX art, not battle map BGs."
+  },
+  "btltsr": {
+    "status": "BTLTSR.BIN blocks 0-1 are 0x70 LZSS tile banks (8x8 / 8x16), not attack opcodes. Blocks 2-3 look like u16 offset tables (possible script index) but opcode stream not recovered. Original choreography NOT available — demos marked reconstructed."
+  }
+}

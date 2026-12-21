@@ -1,0 +1,1820 @@
+{
+  "version": 2,
+  "mapping_rule": "SLPS_019.24 unit グラフィック u16 (at money_off-0x12) == C_ROBOT index directly (NOT minus-one). Confirmed: ν=9, G-Fortress=8, Gundam=1.",
+  "cast": [
+    {
+      "id": "gundam",
+      "name": "ガンダム",
+      "db_num": 1,
+      "c_robot_idx": 1,
+      "graphic_field": 1,
+      "frames": [
+        "unit_gundam_f0.png",
+        "unit_gundam_f1.png",
+        "unit_gundam_f2.png",
+        "unit_gundam_f3.png",
+        "unit_gundam_f4.png"
+      ],
+      "face": "face_gundam.png",
+      "mapping_note": "EXE グラフィック == C_ROBOT index (direct)"
+    },
+    {
+      "id": "nu",
+      "name": "νガンダム",
+      "db_num": 9,
+      "c_robot_idx": 9,
+      "graphic_field": 9,
+      "frames": [
+        "unit_nu_f0.png",
+        "unit_nu_f1.png",
+        "unit_nu_f2.png",
+        "unit_nu_f3.png",
+        "unit_nu_f4.png"
+      ],
+      "face": "face_nu.png",
+      "mapping_note": "EXE グラフィック == C_ROBOT index (direct)"
+    },
+    {
+      "id": "g_fortress",
+      "name": "Ｇーフォートレス",
+      "db_num": 8,
+      "c_robot_idx": 8,
+      "graphic_field": 8,
+      "frames": [
+        "unit_g_fortress_f0.png",
+        "unit_g_fortress_f1.png",
+        "unit_g_fortress_f2.png",
+        "unit_g_fortress_f3.png",
+        "unit_g_fortress_f4.png"
+      ],
+      "face": "face_g_fortress.png",
+      "mapping_note": "EXE グラフィック == C_ROBOT index (direct)"
+    },
+    {
+      "id": "kaiser",
+      "name": "マジンカイザー",
+      "db_num": 217,
+      "c_robot_idx": 206,
+      "graphic_field": 206,
+      "frames": [
+        "unit_kaiser_f0.png",
+        "unit_kaiser_f1.png",
+        "unit_kaiser_f2.png",
+        "unit_kaiser_f3.png",
+        "unit_kaiser_f4.png"
+      ],
+      "face": "face_kaiser.png",
+      "mapping_note": "EXE グラフィック == C_ROBOT index (direct)"
+    },
+    {
+      "id": "eva01",
+      "name": "エヴァ初号機",
+      "db_num": 233,
+      "c_robot_idx": 223,
+      "graphic_field": 223,
+      "frames": [
+        "unit_eva01_f0.png",
+        "unit_eva01_f1.png",
+        "unit_eva01_f2.png",
+        "unit_eva01_f3.png",
+        "unit_eva01_f4.png",
+        "unit_eva01_f5.png",
+        "unit_eva01_f6.png",
+        "unit_eva01_f7.png"
+      ],
+      "face": "face_eva01.png",
+      "mapping_note": "EXE グラフィック == C_ROBOT index (direct)"
+    },
+    {
+      "id": "zaku3",
+      "name": "ザクⅢ",
+      "db_num": 337,
+      "c_robot_idx": 334,
+      "graphic_field": 334,
+      "frames": [
+        "unit_zaku3_f0.png",
+        "unit_zaku3_f1.png",
+        "unit_zaku3_f2.png",
+        "unit_zaku3_f3.png",
+        "unit_zaku3_f4.png"
+      ],
+      "face": "face_zaku3.png",
+      "mapping_note": "EXE グラフィック == C_ROBOT index (direct)"
+    }
+  ],
+  "demos": [
+    {
+      "id": "nu_vs_zaku3",
+      "title": "νガンダム vs ザクⅢ (reconstructed)",
+      "choreography": "reconstructed",
+      "choreography_note": "NOT original BTLTSR scripts — placeholder motion. BTLTSR LZSS blocks are tile banks; tail u16 tables not yet decoded into opcodes.",
+      "background": "bg_placeholder.png",
+      "attacker": "nu",
+      "defender": "zaku3",
+      "steps": [
+        {
+          "t": 0,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 1,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 2,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 3,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 4,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 5,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 6,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 7,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 8,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 9,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 10,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 11,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 12,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 13,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 14,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 15,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 16,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 17,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 18,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 19,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 20,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 21,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 62,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 22,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 64,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 23,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 66,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 24,
+          "attacker_frame": 1,
+          "defender_frame": 0,
+          "attacker_x": 68,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 25,
+          "attacker_frame": 1,
+          "defender_frame": 0,
+          "attacker_x": 70,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 26,
+          "attacker_frame": 1,
+          "defender_frame": 0,
+          "attacker_x": 72,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 27,
+          "attacker_frame": 1,
+          "defender_frame": 0,
+          "attacker_x": 74,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 28,
+          "attacker_frame": 2,
+          "defender_frame": 0,
+          "attacker_x": 76,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 29,
+          "attacker_frame": 2,
+          "defender_frame": 0,
+          "attacker_x": 78,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 30,
+          "attacker_frame": 2,
+          "defender_frame": 0,
+          "attacker_x": 80,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 31,
+          "attacker_frame": 2,
+          "defender_frame": 0,
+          "attacker_x": 82,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 32,
+          "attacker_frame": 3,
+          "defender_frame": 0,
+          "attacker_x": 84,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 33,
+          "attacker_frame": 3,
+          "defender_frame": 0,
+          "attacker_x": 86,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 34,
+          "attacker_frame": 3,
+          "defender_frame": 0,
+          "attacker_x": 88,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 35,
+          "attacker_frame": 3,
+          "defender_frame": 0,
+          "attacker_x": 90,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 36,
+          "attacker_frame": 4,
+          "defender_frame": 0,
+          "attacker_x": 92,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 37,
+          "attacker_frame": 4,
+          "defender_frame": 0,
+          "attacker_x": 94,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 38,
+          "attacker_frame": 4,
+          "defender_frame": 0,
+          "attacker_x": 96,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 39,
+          "attacker_frame": 4,
+          "defender_frame": 0,
+          "attacker_x": 98,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 40,
+          "attacker_frame": 1,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": "flash"
+        },
+        {
+          "t": 41,
+          "attacker_frame": 1,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 42,
+          "attacker_frame": 1,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 43,
+          "attacker_frame": 2,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": "flash"
+        },
+        {
+          "t": 44,
+          "attacker_frame": 2,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 45,
+          "attacker_frame": 2,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 46,
+          "attacker_frame": 3,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": "flash"
+        },
+        {
+          "t": 47,
+          "attacker_frame": 3,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 48,
+          "attacker_frame": 3,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 49,
+          "attacker_frame": 4,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": "flash"
+        },
+        {
+          "t": 50,
+          "attacker_frame": 4,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 51,
+          "attacker_frame": 4,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 52,
+          "attacker_frame": 4,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": "flash"
+        },
+        {
+          "t": 53,
+          "attacker_frame": 4,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 54,
+          "attacker_frame": 4,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 55,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 56,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 57,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 58,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 59,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 60,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 61,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 62,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 63,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 64,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 65,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 66,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 67,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 68,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 69,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        }
+      ]
+    },
+    {
+      "id": "kaiser_vs_eva01",
+      "title": "マジンカイザー vs エヴァ初号機 (reconstructed)",
+      "choreography": "reconstructed",
+      "choreography_note": "NOT original BTLTSR scripts — placeholder motion. BTLTSR LZSS blocks are tile banks; tail u16 tables not yet decoded into opcodes.",
+      "background": "bg_placeholder.png",
+      "attacker": "kaiser",
+      "defender": "eva01",
+      "steps": [
+        {
+          "t": 0,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 1,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 2,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 3,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 4,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 5,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 6,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 7,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 8,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 9,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 10,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 11,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 12,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 13,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 14,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 15,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 16,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 17,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 18,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 19,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 20,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 21,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 62,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 22,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 64,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 23,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 66,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 24,
+          "attacker_frame": 1,
+          "defender_frame": 0,
+          "attacker_x": 68,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 25,
+          "attacker_frame": 1,
+          "defender_frame": 0,
+          "attacker_x": 70,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 26,
+          "attacker_frame": 1,
+          "defender_frame": 0,
+          "attacker_x": 72,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 27,
+          "attacker_frame": 1,
+          "defender_frame": 0,
+          "attacker_x": 74,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 28,
+          "attacker_frame": 2,
+          "defender_frame": 0,
+          "attacker_x": 76,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 29,
+          "attacker_frame": 2,
+          "defender_frame": 0,
+          "attacker_x": 78,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 30,
+          "attacker_frame": 2,
+          "defender_frame": 0,
+          "attacker_x": 80,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 31,
+          "attacker_frame": 2,
+          "defender_frame": 0,
+          "attacker_x": 82,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 32,
+          "attacker_frame": 3,
+          "defender_frame": 0,
+          "attacker_x": 84,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 33,
+          "attacker_frame": 3,
+          "defender_frame": 0,
+          "attacker_x": 86,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 34,
+          "attacker_frame": 3,
+          "defender_frame": 0,
+          "attacker_x": 88,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 35,
+          "attacker_frame": 3,
+          "defender_frame": 0,
+          "attacker_x": 90,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 36,
+          "attacker_frame": 4,
+          "defender_frame": 0,
+          "attacker_x": 92,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 37,
+          "attacker_frame": 4,
+          "defender_frame": 0,
+          "attacker_x": 94,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 38,
+          "attacker_frame": 4,
+          "defender_frame": 0,
+          "attacker_x": 96,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 39,
+          "attacker_frame": 4,
+          "defender_frame": 0,
+          "attacker_x": 98,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 40,
+          "attacker_frame": 1,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": "flash"
+        },
+        {
+          "t": 41,
+          "attacker_frame": 1,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 42,
+          "attacker_frame": 1,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 43,
+          "attacker_frame": 2,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": "flash"
+        },
+        {
+          "t": 44,
+          "attacker_frame": 2,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 45,
+          "attacker_frame": 2,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 46,
+          "attacker_frame": 3,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": "flash"
+        },
+        {
+          "t": 47,
+          "attacker_frame": 3,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 48,
+          "attacker_frame": 3,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 49,
+          "attacker_frame": 4,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": "flash"
+        },
+        {
+          "t": 50,
+          "attacker_frame": 4,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 51,
+          "attacker_frame": 4,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 52,
+          "attacker_frame": 4,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": "flash"
+        },
+        {
+          "t": 53,
+          "attacker_frame": 4,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 54,
+          "attacker_frame": 4,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 55,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 56,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 57,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 58,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 59,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 60,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 61,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 62,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 63,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 64,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 65,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 66,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 67,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 68,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 69,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        }
+      ]
+    },
+    {
+      "id": "gundam_vs_g_fortress",
+      "title": "ガンダム vs Ｇーフォートレス (reconstructed)",
+      "choreography": "reconstructed",
+      "choreography_note": "NOT original BTLTSR scripts — placeholder motion. BTLTSR LZSS blocks are tile banks; tail u16 tables not yet decoded into opcodes.",
+      "background": "bg_placeholder.png",
+      "attacker": "gundam",
+      "defender": "g_fortress",
+      "steps": [
+        {
+          "t": 0,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 1,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 2,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 3,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 4,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 5,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 6,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 7,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 8,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 9,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 10,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 11,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 12,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 13,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 14,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 15,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 16,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 17,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 18,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 19,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 20,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 60,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 21,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 62,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 22,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 64,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 23,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 66,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 24,
+          "attacker_frame": 1,
+          "defender_frame": 0,
+          "attacker_x": 68,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 25,
+          "attacker_frame": 1,
+          "defender_frame": 0,
+          "attacker_x": 70,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 26,
+          "attacker_frame": 1,
+          "defender_frame": 0,
+          "attacker_x": 72,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 27,
+          "attacker_frame": 1,
+          "defender_frame": 0,
+          "attacker_x": 74,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 28,
+          "attacker_frame": 2,
+          "defender_frame": 0,
+          "attacker_x": 76,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 29,
+          "attacker_frame": 2,
+          "defender_frame": 0,
+          "attacker_x": 78,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 30,
+          "attacker_frame": 2,
+          "defender_frame": 0,
+          "attacker_x": 80,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 31,
+          "attacker_frame": 2,
+          "defender_frame": 0,
+          "attacker_x": 82,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 32,
+          "attacker_frame": 3,
+          "defender_frame": 0,
+          "attacker_x": 84,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 33,
+          "attacker_frame": 3,
+          "defender_frame": 0,
+          "attacker_x": 86,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 34,
+          "attacker_frame": 3,
+          "defender_frame": 0,
+          "attacker_x": 88,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 35,
+          "attacker_frame": 3,
+          "defender_frame": 0,
+          "attacker_x": 90,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 36,
+          "attacker_frame": 4,
+          "defender_frame": 0,
+          "attacker_x": 92,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 37,
+          "attacker_frame": 4,
+          "defender_frame": 0,
+          "attacker_x": 94,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 38,
+          "attacker_frame": 4,
+          "defender_frame": 0,
+          "attacker_x": 96,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 39,
+          "attacker_frame": 4,
+          "defender_frame": 0,
+          "attacker_x": 98,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 40,
+          "attacker_frame": 1,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": "flash"
+        },
+        {
+          "t": 41,
+          "attacker_frame": 1,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 42,
+          "attacker_frame": 1,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 43,
+          "attacker_frame": 2,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": "flash"
+        },
+        {
+          "t": 44,
+          "attacker_frame": 2,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 45,
+          "attacker_frame": 2,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 46,
+          "attacker_frame": 3,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": "flash"
+        },
+        {
+          "t": 47,
+          "attacker_frame": 3,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 48,
+          "attacker_frame": 3,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 49,
+          "attacker_frame": 4,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": "flash"
+        },
+        {
+          "t": 50,
+          "attacker_frame": 4,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 51,
+          "attacker_frame": 4,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 52,
+          "attacker_frame": 4,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": "flash"
+        },
+        {
+          "t": 53,
+          "attacker_frame": 4,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 54,
+          "attacker_frame": 4,
+          "defender_frame": 1,
+          "attacker_x": 100,
+          "defender_x": 200,
+          "fx": null
+        },
+        {
+          "t": 55,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 56,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 57,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 58,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 59,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 60,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 61,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 62,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 63,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 64,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 65,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 66,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 67,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 68,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        },
+        {
+          "t": 69,
+          "attacker_frame": 0,
+          "defender_frame": 0,
+          "attacker_x": 100,
+          "defender_x": 210,
+          "fx": null
+        }
+      ]
+    }
+  ]
+}

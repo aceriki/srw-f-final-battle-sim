@@ -1,0 +1,3443 @@
+{
+  "rule": "EXE unit record グラフィック u16 LE (money_off-0x12) == C_ROBOT index directly (not graphic-1).",
+  "evidence": [
+    "νガンダム num=9 graphic=9; C_ROBOT[9] visually ν; C_ROBOT[8] is G-Fortress fighter",
+    "Ｇーフォートレス num=8 graphic=8 == fighter at idx 8",
+    "ガンダム num=1 graphic=1; C_ROBOT[0]==C_ROBOT[1] identical Gundam sprite",
+    "robottable.html documents グラフィック field as distinct from unit order"
+  ],
+  "units": [
+    {
+      "num": 1,
+      "rname": "ガンダム",
+      "graphic": 1,
+      "c_robot_idx": 1,
+      "money_off": 76302,
+      "note": "ok"
+    },
+    {
+      "num": 2,
+      "rname": "スーパーガンダム",
+      "graphic": 4,
+      "c_robot_idx": 4,
+      "money_off": 76372,
+      "note": "ok"
+    },
+    {
+      "num": 3,
+      "rname": "ガンダムｍｋⅡ",
+      "graphic": 2,
+      "c_robot_idx": 2,
+      "money_off": 76454,
+      "note": "ok"
+    },
+    {
+      "num": 4,
+      "rname": "Ｇディフェンサー",
+      "graphic": 3,
+      "c_robot_idx": 3,
+      "money_off": 76528,
+      "note": "ok"
+    },
+    {
+      "num": 5,
+      "rname": "Ｚガンダム",
+      "graphic": 5,
+      "c_robot_idx": 5,
+      "money_off": 76586,
+      "note": "ok"
+    },
+    {
+      "num": 6,
+      "rname": "ウェイブライダー",
+      "graphic": 6,
+      "c_robot_idx": 6,
+      "money_off": 76660,
+      "note": "ok"
+    },
+    {
+      "num": 7,
+      "rname": "ＺＺガンダム",
+      "graphic": 7,
+      "c_robot_idx": 7,
+      "money_off": 76722,
+      "note": "ok"
+    },
+    {
+      "num": 8,
+      "rname": "Ｇーフォートレス",
+      "graphic": 8,
+      "c_robot_idx": 8,
+      "money_off": 76796,
+      "note": "ok"
+    },
+    {
+      "num": 9,
+      "rname": "νガンダム",
+      "graphic": 9,
+      "c_robot_idx": 9,
+      "money_off": 76858,
+      "note": "ok"
+    },
+    {
+      "num": 10,
+      "rname": "Ｆ９１",
+      "graphic": 10,
+      "c_robot_idx": 10,
+      "money_off": 76940,
+      "note": "ok"
+    },
+    {
+      "num": 11,
+      "rname": "ＮＴー１アレックス",
+      "graphic": 11,
+      "c_robot_idx": 11,
+      "money_off": 77010,
+      "note": "ok"
+    },
+    {
+      "num": 12,
+      "rname": "ＧＰー０１Ｆｂ",
+      "graphic": 12,
+      "c_robot_idx": 12,
+      "money_off": 77076,
+      "note": "ok"
+    },
+    {
+      "num": 13,
+      "rname": "ＧＰー０２Ａサイサリス",
+      "graphic": 13,
+      "c_robot_idx": 13,
+      "money_off": 77142,
+      "note": "ok"
+    },
+    {
+      "num": 14,
+      "rname": "ＧＰー０３デンドロビウム",
+      "graphic": 14,
+      "c_robot_idx": 14,
+      "money_off": 77208,
+      "note": "ok"
+    },
+    {
+      "num": 15,
+      "rname": "ＧＰー０３Ｓステイメン",
+      "graphic": 15,
+      "c_robot_idx": 15,
+      "money_off": 77286,
+      "note": "ok"
+    },
+    {
+      "num": 16,
+      "rname": "ガンキャノン",
+      "graphic": 16,
+      "c_robot_idx": 16,
+      "money_off": 77348,
+      "note": "multi2"
+    },
+    {
+      "num": 17,
+      "rname": "ガンタンク",
+      "graphic": 17,
+      "c_robot_idx": 17,
+      "money_off": 77410,
+      "note": "ok"
+    },
+    {
+      "num": 18,
+      "rname": "ボール",
+      "graphic": 18,
+      "c_robot_idx": 18,
+      "money_off": 77468,
+      "note": "ok"
+    },
+    {
+      "num": 19,
+      "rname": "ネモ",
+      "graphic": 19,
+      "c_robot_idx": 19,
+      "money_off": 77522,
+      "note": "ok"
+    },
+    {
+      "num": 20,
+      "rname": "ＧＭⅢ",
+      "graphic": 16,
+      "c_robot_idx": 16,
+      "money_off": 77348,
+      "note": "multi2"
+    },
+    {
+      "num": 21,
+      "rname": "ジェガン",
+      "graphic": 21,
+      "c_robot_idx": 21,
+      "money_off": 77654,
+      "note": "ok"
+    },
+    {
+      "num": 22,
+      "rname": "リ・ガズィ（ＢＷＳ）",
+      "graphic": 23,
+      "c_robot_idx": 23,
+      "money_off": 77724,
+      "note": "ok"
+    },
+    {
+      "num": 23,
+      "rname": "リ・ガズィ",
+      "graphic": 22,
+      "c_robot_idx": 22,
+      "money_off": 77786,
+      "note": "ok"
+    },
+    {
+      "num": 24,
+      "rname": "ゲッター１",
+      "graphic": 24,
+      "c_robot_idx": 24,
+      "money_off": 77856,
+      "note": "ok"
+    },
+    {
+      "num": 25,
+      "rname": "ゲッター２",
+      "graphic": 25,
+      "c_robot_idx": 25,
+      "money_off": 77922,
+      "note": "ok"
+    },
+    {
+      "num": 26,
+      "rname": "ゲッター３",
+      "graphic": 26,
+      "c_robot_idx": 26,
+      "money_off": 77988,
+      "note": "ok"
+    },
+    {
+      "num": 27,
+      "rname": "ゲッタードラゴン",
+      "graphic": 27,
+      "c_robot_idx": 27,
+      "money_off": 78054,
+      "note": "multi2"
+    },
+    {
+      "num": 28,
+      "rname": "ゲッターライガー",
+      "graphic": 28,
+      "c_robot_idx": 28,
+      "money_off": 78124,
+      "note": "ok"
+    },
+    {
+      "num": 29,
+      "rname": "ゲッターポセイドン",
+      "graphic": 29,
+      "c_robot_idx": 29,
+      "money_off": 78186,
+      "note": "ok"
+    },
+    {
+      "num": 30,
+      "rname": "マジンガーＺ",
+      "graphic": 30,
+      "c_robot_idx": 30,
+      "money_off": 78252,
+      "note": "ok"
+    },
+    {
+      "num": 31,
+      "rname": "マジンガーＺ",
+      "graphic": 31,
+      "c_robot_idx": 31,
+      "money_off": 78326,
+      "note": "ok"
+    },
+    {
+      "num": 32,
+      "rname": "マジンガーＺ",
+      "graphic": 31,
+      "c_robot_idx": 31,
+      "money_off": 78416,
+      "note": "ok"
+    },
+    {
+      "num": 33,
+      "rname": "グレートマジンガー",
+      "graphic": 32,
+      "c_robot_idx": 32,
+      "money_off": 78514,
+      "note": "ok"
+    },
+    {
+      "num": 34,
+      "rname": "アフロダイＡ",
+      "graphic": 33,
+      "c_robot_idx": 33,
+      "money_off": 78616,
+      "note": "ok"
+    },
+    {
+      "num": 35,
+      "rname": "ダイアナンＡ",
+      "graphic": 34,
+      "c_robot_idx": 34,
+      "money_off": 78678,
+      "note": "ok"
+    },
+    {
+      "num": 36,
+      "rname": "ボスボロット",
+      "graphic": 35,
+      "c_robot_idx": 35,
+      "money_off": 78744,
+      "note": "ok"
+    },
+    {
+      "num": 37,
+      "rname": "ビューナスＡ",
+      "graphic": 36,
+      "c_robot_idx": 36,
+      "money_off": 78810,
+      "note": "ok"
+    },
+    {
+      "num": 38,
+      "rname": "コン・バトラーＶ",
+      "graphic": 37,
+      "c_robot_idx": 37,
+      "money_off": 78880,
+      "note": "ok"
+    },
+    {
+      "num": 39,
+      "rname": "バトルジェット",
+      "graphic": 297,
+      "c_robot_idx": 297,
+      "money_off": 78994,
+      "note": "ok"
+    },
+    {
+      "num": 40,
+      "rname": "バトルクラッシャー",
+      "graphic": 298,
+      "c_robot_idx": 298,
+      "money_off": 79060,
+      "note": "multi2"
+    },
+    {
+      "num": 41,
+      "rname": "バトルタンク",
+      "graphic": 299,
+      "c_robot_idx": 299,
+      "money_off": 79126,
+      "note": "ok"
+    },
+    {
+      "num": 42,
+      "rname": "バトルマリン",
+      "graphic": 298,
+      "c_robot_idx": 298,
+      "money_off": 79060,
+      "note": "multi2"
+    },
+    {
+      "num": 43,
+      "rname": "バトルクラフト",
+      "graphic": 301,
+      "c_robot_idx": 301,
+      "money_off": 79242,
+      "note": "ok"
+    },
+    {
+      "num": 44,
+      "rname": "ダイターン３",
+      "graphic": 38,
+      "c_robot_idx": 38,
+      "money_off": 79300,
+      "note": "ok"
+    },
+    {
+      "num": 45,
+      "rname": "ダイファイター",
+      "graphic": 39,
+      "c_robot_idx": 39,
+      "money_off": 79382,
+      "note": "ok"
+    },
+    {
+      "num": 46,
+      "rname": "ダイタンク",
+      "graphic": 40,
+      "c_robot_idx": 40,
+      "money_off": 79448,
+      "note": "ok"
+    },
+    {
+      "num": 47,
+      "rname": "ダンバイン",
+      "graphic": 41,
+      "c_robot_idx": 41,
+      "money_off": 79506,
+      "note": "multi2"
+    },
+    {
+      "num": 48,
+      "rname": "ビルバイン",
+      "graphic": 42,
+      "c_robot_idx": 42,
+      "money_off": 79576,
+      "note": "multi2"
+    },
+    {
+      "num": 49,
+      "rname": "ウイングキャリバー",
+      "graphic": 43,
+      "c_robot_idx": 43,
+      "money_off": 79654,
+      "note": "multi2"
+    },
+    {
+      "num": 50,
+      "rname": "ボチューン",
+      "graphic": 44,
+      "c_robot_idx": 44,
+      "money_off": 79712,
+      "note": "ok"
+    },
+    {
+      "num": 51,
+      "rname": "ゴーショーグン",
+      "graphic": 45,
+      "c_robot_idx": 45,
+      "money_off": 79778,
+      "note": "ok"
+    },
+    {
+      "num": 52,
+      "rname": "ダンクーガ",
+      "graphic": null,
+      "c_robot_idx": null,
+      "money_off": null,
+      "note": "missing"
+    },
+    {
+      "num": 53,
+      "rname": "イーグルファイターＮ",
+      "graphic": 47,
+      "c_robot_idx": 47,
+      "money_off": 79934,
+      "note": "multi2"
+    },
+    {
+      "num": 54,
+      "rname": "イーグルファイターＡ",
+      "graphic": 47,
+      "c_robot_idx": 47,
+      "money_off": 79934,
+      "note": "multi2"
+    },
+    {
+      "num": 55,
+      "rname": "イーグルファイターＨ",
+      "graphic": 49,
+      "c_robot_idx": 49,
+      "money_off": 80062,
+      "note": "ok"
+    },
+    {
+      "num": 56,
+      "rname": "ランドクーガーＮ",
+      "graphic": 50,
+      "c_robot_idx": 50,
+      "money_off": 80128,
+      "note": "multi4"
+    },
+    {
+      "num": 57,
+      "rname": "ランドクーガーＡ",
+      "graphic": 50,
+      "c_robot_idx": 50,
+      "money_off": 80128,
+      "note": "multi4"
+    },
+    {
+      "num": 58,
+      "rname": "ランドクーガーＨ",
+      "graphic": 52,
+      "c_robot_idx": 52,
+      "money_off": 80248,
+      "note": "multi2"
+    },
+    {
+      "num": 59,
+      "rname": "ランドライガーＮ",
+      "graphic": 50,
+      "c_robot_idx": 50,
+      "money_off": 80128,
+      "note": "multi4"
+    },
+    {
+      "num": 60,
+      "rname": "ランドライガーＡ",
+      "graphic": 50,
+      "c_robot_idx": 50,
+      "money_off": 80128,
+      "note": "multi4"
+    },
+    {
+      "num": 61,
+      "rname": "ランドライガーＨ",
+      "graphic": 52,
+      "c_robot_idx": 52,
+      "money_off": 80248,
+      "note": "multi2"
+    },
+    {
+      "num": 62,
+      "rname": "ビッグモスＮ",
+      "graphic": 56,
+      "c_robot_idx": 56,
+      "money_off": 80492,
+      "note": "multi3"
+    },
+    {
+      "num": 63,
+      "rname": "ビッグモスＡ",
+      "graphic": 56,
+      "c_robot_idx": 56,
+      "money_off": 80492,
+      "note": "multi3"
+    },
+    {
+      "num": 64,
+      "rname": "ビッグモスＨ",
+      "graphic": 56,
+      "c_robot_idx": 56,
+      "money_off": 80492,
+      "note": "multi3"
+    },
+    {
+      "num": 65,
+      "rname": "アトールⅤ",
+      "graphic": 59,
+      "c_robot_idx": 59,
+      "money_off": 80698,
+      "note": "ok"
+    },
+    {
+      "num": 66,
+      "rname": "ゴッドネロス",
+      "graphic": 60,
+      "c_robot_idx": 60,
+      "money_off": 80768,
+      "note": "ok"
+    },
+    {
+      "num": 67,
+      "rname": "サイバスター",
+      "graphic": 61,
+      "c_robot_idx": 61,
+      "money_off": 80830,
+      "note": "ok"
+    },
+    {
+      "num": 68,
+      "rname": "サイバード",
+      "graphic": 62,
+      "c_robot_idx": 62,
+      "money_off": 80904,
+      "note": "ok"
+    },
+    {
+      "num": 69,
+      "rname": "グランゾン",
+      "graphic": 63,
+      "c_robot_idx": 63,
+      "money_off": 80966,
+      "note": "ok"
+    },
+    {
+      "num": 70,
+      "rname": "ネオ・グランゾン",
+      "graphic": 64,
+      "c_robot_idx": 64,
+      "money_off": 81032,
+      "note": "ok"
+    },
+    {
+      "num": 71,
+      "rname": "ヴァルシオーネＲ",
+      "graphic": 65,
+      "c_robot_idx": 65,
+      "money_off": 81102,
+      "note": "ok"
+    },
+    {
+      "num": 72,
+      "rname": "ザムジード",
+      "graphic": 66,
+      "c_robot_idx": 66,
+      "money_off": 81172,
+      "note": "ok"
+    },
+    {
+      "num": 73,
+      "rname": "グランヴェール",
+      "graphic": 67,
+      "c_robot_idx": 67,
+      "money_off": 81242,
+      "note": "ok"
+    },
+    {
+      "num": 74,
+      "rname": "ガッデス",
+      "graphic": 68,
+      "c_robot_idx": 68,
+      "money_off": 81316,
+      "note": "ok"
+    },
+    {
+      "num": 75,
+      "rname": "ウィーゾル改",
+      "graphic": 69,
+      "c_robot_idx": 69,
+      "money_off": 81382,
+      "note": "ok"
+    },
+    {
+      "num": 76,
+      "rname": "ノルス・レイ",
+      "graphic": 70,
+      "c_robot_idx": 70,
+      "money_off": 81444,
+      "note": "ok"
+    },
+    {
+      "num": 77,
+      "rname": "ゲシュペンスト",
+      "graphic": 71,
+      "c_robot_idx": 71,
+      "money_off": 81506,
+      "note": "ok"
+    },
+    {
+      "num": 78,
+      "rname": "ゲシュペンスト",
+      "graphic": 72,
+      "c_robot_idx": 72,
+      "money_off": 81568,
+      "note": "ok"
+    },
+    {
+      "num": 79,
+      "rname": "ゲシュペンストｍｋⅡ",
+      "graphic": 73,
+      "c_robot_idx": 73,
+      "money_off": 81638,
+      "note": "ok"
+    },
+    {
+      "num": 80,
+      "rname": "ザク改",
+      "graphic": 74,
+      "c_robot_idx": 74,
+      "money_off": 81704,
+      "note": "ok"
+    },
+    {
+      "num": 81,
+      "rname": "ドムⅡ",
+      "graphic": 75,
+      "c_robot_idx": 75,
+      "money_off": 81774,
+      "note": "ok"
+    },
+    {
+      "num": 82,
+      "rname": "旧ザク",
+      "graphic": 76,
+      "c_robot_idx": 76,
+      "money_off": 81840,
+      "note": "ok"
+    },
+    {
+      "num": 83,
+      "rname": "アッザム",
+      "graphic": 77,
+      "c_robot_idx": 77,
+      "money_off": 81902,
+      "note": "ok"
+    },
+    {
+      "num": 84,
+      "rname": "エルメス",
+      "graphic": 78,
+      "c_robot_idx": 78,
+      "money_off": 81960,
+      "note": "ok"
+    },
+    {
+      "num": 85,
+      "rname": "マラサイ",
+      "graphic": 79,
+      "c_robot_idx": 79,
+      "money_off": 82022,
+      "note": "multi2"
+    },
+    {
+      "num": 86,
+      "rname": "バーザム",
+      "graphic": 79,
+      "c_robot_idx": 79,
+      "money_off": 82022,
+      "note": "multi2"
+    },
+    {
+      "num": 87,
+      "rname": "ハンブラビ",
+      "graphic": 81,
+      "c_robot_idx": 81,
+      "money_off": 82142,
+      "note": "ok"
+    },
+    {
+      "num": 88,
+      "rname": "ハンブラビ（ＭＡ）",
+      "graphic": 82,
+      "c_robot_idx": 82,
+      "money_off": 82208,
+      "note": "ok"
+    },
+    {
+      "num": 89,
+      "rname": "アッシマー",
+      "graphic": 83,
+      "c_robot_idx": 83,
+      "money_off": 82262,
+      "note": "multi2"
+    },
+    {
+      "num": 90,
+      "rname": "アッシマー（ＭＡ）",
+      "graphic": 84,
+      "c_robot_idx": 84,
+      "money_off": 82320,
+      "note": "ok"
+    },
+    {
+      "num": 91,
+      "rname": "サイコガンダム",
+      "graphic": 85,
+      "c_robot_idx": 85,
+      "money_off": 82374,
+      "note": "multi2"
+    },
+    {
+      "num": 92,
+      "rname": "サイコガンダム（ＭＡ）",
+      "graphic": 85,
+      "c_robot_idx": 85,
+      "money_off": 82374,
+      "note": "multi2"
+    },
+    {
+      "num": 93,
+      "rname": "バイアラン",
+      "graphic": 87,
+      "c_robot_idx": 87,
+      "money_off": 82498,
+      "note": "ok"
+    },
+    {
+      "num": 94,
+      "rname": "ガブスレイ",
+      "graphic": 83,
+      "c_robot_idx": 83,
+      "money_off": 82262,
+      "note": "multi2"
+    },
+    {
+      "num": 95,
+      "rname": "ガブスレイ（ＭＡ）",
+      "graphic": 89,
+      "c_robot_idx": 89,
+      "money_off": 82618,
+      "note": "ok"
+    },
+    {
+      "num": 96,
+      "rname": "バウンド・ドック",
+      "graphic": 90,
+      "c_robot_idx": 90,
+      "money_off": 82676,
+      "note": "ok"
+    },
+    {
+      "num": 97,
+      "rname": "バウンド・ドック（ＭＡ）",
+      "graphic": 91,
+      "c_robot_idx": 91,
+      "money_off": 82738,
+      "note": "ok"
+    },
+    {
+      "num": 98,
+      "rname": "サイコガンダムｍｋⅡ",
+      "graphic": 92,
+      "c_robot_idx": 92,
+      "money_off": 82796,
+      "note": "multi2"
+    },
+    {
+      "num": 99,
+      "rname": "サイコガンダムｍｋⅡ（ＭＡ）",
+      "graphic": 92,
+      "c_robot_idx": 92,
+      "money_off": 82796,
+      "note": "multi2"
+    },
+    {
+      "num": 100,
+      "rname": "百式",
+      "graphic": 94,
+      "c_robot_idx": 94,
+      "money_off": 82924,
+      "note": "ok"
+    },
+    {
+      "num": 101,
+      "rname": "メタス",
+      "graphic": 95,
+      "c_robot_idx": 95,
+      "money_off": 82994,
+      "note": "ok"
+    },
+    {
+      "num": 102,
+      "rname": "メタス（ＭＡ）",
+      "graphic": 96,
+      "c_robot_idx": 96,
+      "money_off": 83056,
+      "note": "ok"
+    },
+    {
+      "num": 103,
+      "rname": "ブラウ・ブロ",
+      "graphic": 97,
+      "c_robot_idx": 97,
+      "money_off": 83114,
+      "note": "ok"
+    },
+    {
+      "num": 104,
+      "rname": "ビグロ",
+      "graphic": 98,
+      "c_robot_idx": 98,
+      "money_off": 83168,
+      "note": "ok"
+    },
+    {
+      "num": 105,
+      "rname": "ケンプファー",
+      "graphic": 99,
+      "c_robot_idx": 99,
+      "money_off": 83230,
+      "note": "ok"
+    },
+    {
+      "num": 106,
+      "rname": "ヴァル・ヴァロ",
+      "graphic": 100,
+      "c_robot_idx": 100,
+      "money_off": 83304,
+      "note": "ok"
+    },
+    {
+      "num": 107,
+      "rname": "ガーベラ・テトラ",
+      "graphic": 101,
+      "c_robot_idx": 101,
+      "money_off": 83374,
+      "note": "ok"
+    },
+    {
+      "num": 108,
+      "rname": "ノイエ・ジール",
+      "graphic": 102,
+      "c_robot_idx": 102,
+      "money_off": 83436,
+      "note": "ok"
+    },
+    {
+      "num": 109,
+      "rname": "キュベレイ",
+      "graphic": 103,
+      "c_robot_idx": 103,
+      "money_off": 83510,
+      "note": "ok"
+    },
+    {
+      "num": 110,
+      "rname": "キュベレイｍｋⅡ",
+      "graphic": 104,
+      "c_robot_idx": 104,
+      "money_off": 83576,
+      "note": "multi2"
+    },
+    {
+      "num": 111,
+      "rname": "ガルスＪ",
+      "graphic": 105,
+      "c_robot_idx": 105,
+      "money_off": 83642,
+      "note": "ok"
+    },
+    {
+      "num": 112,
+      "rname": "ズサ",
+      "graphic": 106,
+      "c_robot_idx": 106,
+      "money_off": 83704,
+      "note": "ok"
+    },
+    {
+      "num": 113,
+      "rname": "ハンマ・ハンマ",
+      "graphic": 107,
+      "c_robot_idx": 107,
+      "money_off": 83762,
+      "note": "ok"
+    },
+    {
+      "num": 114,
+      "rname": "Ｒ・ジャジャ",
+      "graphic": 108,
+      "c_robot_idx": 108,
+      "money_off": 83824,
+      "note": "ok"
+    },
+    {
+      "num": 115,
+      "rname": "バウ",
+      "graphic": 109,
+      "c_robot_idx": 109,
+      "money_off": 83886,
+      "note": "ok"
+    },
+    {
+      "num": 116,
+      "rname": "バウ（ＭＡ）",
+      "graphic": 110,
+      "c_robot_idx": 110,
+      "money_off": 83952,
+      "note": "ok"
+    },
+    {
+      "num": 117,
+      "rname": "ドライセン",
+      "graphic": 111,
+      "c_robot_idx": 111,
+      "money_off": 84014,
+      "note": "ok"
+    },
+    {
+      "num": 118,
+      "rname": "クイン・マンサ",
+      "graphic": 112,
+      "c_robot_idx": 112,
+      "money_off": 84080,
+      "note": "ok"
+    },
+    {
+      "num": 119,
+      "rname": "ドーベンウルフ",
+      "graphic": 113,
+      "c_robot_idx": 113,
+      "money_off": 84142,
+      "note": "ok"
+    },
+    {
+      "num": 120,
+      "rname": "ゲーマルク",
+      "graphic": 114,
+      "c_robot_idx": 114,
+      "money_off": 84228,
+      "note": "ok"
+    },
+    {
+      "num": 121,
+      "rname": "ギラ・ドーガ",
+      "graphic": 115,
+      "c_robot_idx": 115,
+      "money_off": 84310,
+      "note": "ok"
+    },
+    {
+      "num": 122,
+      "rname": "レズン専用ギラ・ドーガ",
+      "graphic": 116,
+      "c_robot_idx": 116,
+      "money_off": 84376,
+      "note": "ok"
+    },
+    {
+      "num": 123,
+      "rname": "ヤクト・ドーガ",
+      "graphic": 117,
+      "c_robot_idx": 117,
+      "money_off": 84442,
+      "note": "ok"
+    },
+    {
+      "num": 124,
+      "rname": "ヤクト・ドーガ",
+      "graphic": 118,
+      "c_robot_idx": 118,
+      "money_off": 84504,
+      "note": "ok"
+    },
+    {
+      "num": 125,
+      "rname": "ヤクト・ドーガ",
+      "graphic": 319,
+      "c_robot_idx": 319,
+      "money_off": 84578,
+      "note": "ok"
+    },
+    {
+      "num": 126,
+      "rname": "サザビー",
+      "graphic": 119,
+      "c_robot_idx": 119,
+      "money_off": 84648,
+      "note": "ok"
+    },
+    {
+      "num": 127,
+      "rname": "α・アジール",
+      "graphic": 120,
+      "c_robot_idx": 120,
+      "money_off": 84722,
+      "note": "ok"
+    },
+    {
+      "num": 128,
+      "rname": "ビギナ・ギナ",
+      "graphic": 121,
+      "c_robot_idx": 121,
+      "money_off": 84788,
+      "note": "ok"
+    },
+    {
+      "num": 129,
+      "rname": "ベルガ・ギロス",
+      "graphic": 122,
+      "c_robot_idx": 122,
+      "money_off": 84850,
+      "note": "ok"
+    },
+    {
+      "num": 130,
+      "rname": "ラフレシア",
+      "graphic": 123,
+      "c_robot_idx": 123,
+      "money_off": 84912,
+      "note": "ok"
+    },
+    {
+      "num": 131,
+      "rname": "メカザウルス・サキ",
+      "graphic": 124,
+      "c_robot_idx": 124,
+      "money_off": 84982,
+      "note": "ok"
+    },
+    {
+      "num": 132,
+      "rname": "メカザウルス・バド",
+      "graphic": 125,
+      "c_robot_idx": 125,
+      "money_off": 85040,
+      "note": "ok"
+    },
+    {
+      "num": 133,
+      "rname": "メカザウルス・ザイ",
+      "graphic": 126,
+      "c_robot_idx": 126,
+      "money_off": 85098,
+      "note": "ok"
+    },
+    {
+      "num": 134,
+      "rname": "メカザウルス・ズー",
+      "graphic": 127,
+      "c_robot_idx": 127,
+      "money_off": 85156,
+      "note": "ok"
+    },
+    {
+      "num": 135,
+      "rname": "メカザウルス・ゼンⅡ",
+      "graphic": 128,
+      "c_robot_idx": 128,
+      "money_off": 85218,
+      "note": "ok"
+    },
+    {
+      "num": 136,
+      "rname": "メカザウルス・ダイ",
+      "graphic": 129,
+      "c_robot_idx": 129,
+      "money_off": 85276,
+      "note": "ok"
+    },
+    {
+      "num": 137,
+      "rname": "メカザウルス・シグ",
+      "graphic": 130,
+      "c_robot_idx": 130,
+      "money_off": 85334,
+      "note": "ok"
+    },
+    {
+      "num": 138,
+      "rname": "機械獣ダブラスＭ２",
+      "graphic": 131,
+      "c_robot_idx": 131,
+      "money_off": 85396,
+      "note": "multi2"
+    },
+    {
+      "num": 139,
+      "rname": "機械獣ガラダＫ７",
+      "graphic": 131,
+      "c_robot_idx": 131,
+      "money_off": 85396,
+      "note": "multi2"
+    },
+    {
+      "num": 140,
+      "rname": "機械獣トロスＤ７",
+      "graphic": 133,
+      "c_robot_idx": 133,
+      "money_off": 85520,
+      "note": "ok"
+    },
+    {
+      "num": 141,
+      "rname": "ラインＸ１",
+      "graphic": 134,
+      "c_robot_idx": 134,
+      "money_off": 85578,
+      "note": "ok"
+    },
+    {
+      "num": 142,
+      "rname": "機械獣ジェノバＭ９",
+      "graphic": 135,
+      "c_robot_idx": 135,
+      "money_off": 85636,
+      "note": "ok"
+    },
+    {
+      "num": 143,
+      "rname": "機械獣スパルタンＫ５",
+      "graphic": 136,
+      "c_robot_idx": 136,
+      "money_off": 85694,
+      "note": "ok"
+    },
+    {
+      "num": 144,
+      "rname": "機械獣アブドラＵ６",
+      "graphic": 137,
+      "c_robot_idx": 137,
+      "money_off": 85752,
+      "note": "ok"
+    },
+    {
+      "num": 145,
+      "rname": "飛行要塞グール",
+      "graphic": 138,
+      "c_robot_idx": 138,
+      "money_off": 85810,
+      "note": "multi3"
+    },
+    {
+      "num": 146,
+      "rname": "海底要塞ブード",
+      "graphic": 139,
+      "c_robot_idx": 139,
+      "money_off": 85876,
+      "note": "ok"
+    },
+    {
+      "num": 147,
+      "rname": "戦闘獣グラトニオス",
+      "graphic": 140,
+      "c_robot_idx": 140,
+      "money_off": 85942,
+      "note": "multi2"
+    },
+    {
+      "num": 148,
+      "rname": "戦闘獣オベリウス",
+      "graphic": 140,
+      "c_robot_idx": 140,
+      "money_off": 85942,
+      "note": "multi2"
+    },
+    {
+      "num": 149,
+      "rname": "光波獣ピクドロン",
+      "graphic": 142,
+      "c_robot_idx": 142,
+      "money_off": 86070,
+      "note": "ok"
+    },
+    {
+      "num": 150,
+      "rname": "ギルギルガン",
+      "graphic": 143,
+      "c_robot_idx": 143,
+      "money_off": 86132,
+      "note": "ok"
+    },
+    {
+      "num": 151,
+      "rname": "メカギルギルガン",
+      "graphic": 144,
+      "c_robot_idx": 144,
+      "money_off": 86194,
+      "note": "ok"
+    },
+    {
+      "num": 152,
+      "rname": "ドラゴノザウルス",
+      "graphic": 145,
+      "c_robot_idx": 145,
+      "money_off": 86256,
+      "note": "ok"
+    },
+    {
+      "num": 153,
+      "rname": "ヴァルシオン",
+      "graphic": 146,
+      "c_robot_idx": 146,
+      "money_off": 86318,
+      "note": "multi3"
+    },
+    {
+      "num": 154,
+      "rname": "ドラムロ",
+      "graphic": 147,
+      "c_robot_idx": 147,
+      "money_off": 86376,
+      "note": "ok"
+    },
+    {
+      "num": 155,
+      "rname": "レプラカーン",
+      "graphic": 148,
+      "c_robot_idx": 148,
+      "money_off": 86434,
+      "note": "ok"
+    },
+    {
+      "num": 156,
+      "rname": "ハイパーレプラカーン",
+      "graphic": 149,
+      "c_robot_idx": 149,
+      "money_off": 86520,
+      "note": "ok"
+    },
+    {
+      "num": 157,
+      "rname": "ズワァース",
+      "graphic": 150,
+      "c_robot_idx": 150,
+      "money_off": 86606,
+      "note": "ok"
+    },
+    {
+      "num": 158,
+      "rname": "ビアレス",
+      "graphic": 151,
+      "c_robot_idx": 151,
+      "money_off": 86676,
+      "note": "ok"
+    },
+    {
+      "num": 159,
+      "rname": "ライネック",
+      "graphic": 152,
+      "c_robot_idx": 152,
+      "money_off": 86742,
+      "note": "ok"
+    },
+    {
+      "num": 160,
+      "rname": "ハイパーライネック",
+      "graphic": 153,
+      "c_robot_idx": 153,
+      "money_off": 86816,
+      "note": "ok"
+    },
+    {
+      "num": 161,
+      "rname": "バストール",
+      "graphic": 154,
+      "c_robot_idx": 154,
+      "money_off": 86890,
+      "note": "ok"
+    },
+    {
+      "num": 162,
+      "rname": "ガラバ",
+      "graphic": 155,
+      "c_robot_idx": 155,
+      "money_off": 86960,
+      "note": "ok"
+    },
+    {
+      "num": 163,
+      "rname": "ハイパーガラバ",
+      "graphic": 156,
+      "c_robot_idx": 156,
+      "money_off": 87026,
+      "note": "ok"
+    },
+    {
+      "num": 164,
+      "rname": "ブブリィ",
+      "graphic": 316,
+      "c_robot_idx": 316,
+      "money_off": 87100,
+      "note": "ok"
+    },
+    {
+      "num": 165,
+      "rname": "ウィル・ウィプス",
+      "graphic": 157,
+      "c_robot_idx": 157,
+      "money_off": 87170,
+      "note": "ok"
+    },
+    {
+      "num": 166,
+      "rname": "ゲア・ガリング",
+      "graphic": 158,
+      "c_robot_idx": 158,
+      "money_off": 87232,
+      "note": "ok"
+    },
+    {
+      "num": 167,
+      "rname": "スプリガン",
+      "graphic": 317,
+      "c_robot_idx": 317,
+      "money_off": 87294,
+      "note": "ok"
+    },
+    {
+      "num": 168,
+      "rname": "ゴラオン",
+      "graphic": 303,
+      "c_robot_idx": 303,
+      "money_off": 87356,
+      "note": "multi2"
+    },
+    {
+      "num": 169,
+      "rname": "グラン・ガラン",
+      "graphic": 304,
+      "c_robot_idx": 304,
+      "money_off": 87422,
+      "note": "ok"
+    },
+    {
+      "num": 170,
+      "rname": "マグマ獣ガルムス",
+      "graphic": 159,
+      "c_robot_idx": 159,
+      "money_off": 87488,
+      "note": "ok"
+    },
+    {
+      "num": 171,
+      "rname": "ビッグガルーダ",
+      "graphic": 160,
+      "c_robot_idx": 160,
+      "money_off": 87546,
+      "note": "ok"
+    },
+    {
+      "num": 172,
+      "rname": "ブンドル艦",
+      "graphic": 161,
+      "c_robot_idx": 161,
+      "money_off": 87608,
+      "note": "multi2"
+    },
+    {
+      "num": 173,
+      "rname": "カットナル艦",
+      "graphic": 161,
+      "c_robot_idx": 161,
+      "money_off": 87608,
+      "note": "multi2"
+    },
+    {
+      "num": 174,
+      "rname": "ケルナグール艦",
+      "graphic": 163,
+      "c_robot_idx": 163,
+      "money_off": 87740,
+      "note": "ok"
+    },
+    {
+      "num": 175,
+      "rname": "ゴーナグール",
+      "graphic": 164,
+      "c_robot_idx": 164,
+      "money_off": 87806,
+      "note": "ok"
+    },
+    {
+      "num": 176,
+      "rname": "ザンジバル",
+      "graphic": 165,
+      "c_robot_idx": 165,
+      "money_off": 87864,
+      "note": "ok"
+    },
+    {
+      "num": 177,
+      "rname": "ミデア",
+      "graphic": 166,
+      "c_robot_idx": 166,
+      "money_off": 87926,
+      "note": "ok"
+    },
+    {
+      "num": 178,
+      "rname": "ガウ",
+      "graphic": 167,
+      "c_robot_idx": 167,
+      "money_off": 87980,
+      "note": "ok"
+    },
+    {
+      "num": 179,
+      "rname": "ダブデ",
+      "graphic": 168,
+      "c_robot_idx": 168,
+      "money_off": 88050,
+      "note": "ok"
+    },
+    {
+      "num": 180,
+      "rname": "トロイホース",
+      "graphic": 169,
+      "c_robot_idx": 169,
+      "money_off": 88120,
+      "note": "ok"
+    },
+    {
+      "num": 181,
+      "rname": "グラーフツェペリン",
+      "graphic": 170,
+      "c_robot_idx": 170,
+      "money_off": 88186,
+      "note": "ok"
+    },
+    {
+      "num": 182,
+      "rname": "ドゴス・ギア",
+      "graphic": 171,
+      "c_robot_idx": 171,
+      "money_off": 88252,
+      "note": "ok"
+    },
+    {
+      "num": 183,
+      "rname": "アレキサンドリア",
+      "graphic": 172,
+      "c_robot_idx": 172,
+      "money_off": 88322,
+      "note": "ok"
+    },
+    {
+      "num": 184,
+      "rname": "ムサイ改",
+      "graphic": 173,
+      "c_robot_idx": 173,
+      "money_off": 88388,
+      "note": "ok"
+    },
+    {
+      "num": 185,
+      "rname": "アーガマ",
+      "graphic": 174,
+      "c_robot_idx": 174,
+      "money_off": 88450,
+      "note": "ok"
+    },
+    {
+      "num": 186,
+      "rname": "スードリ",
+      "graphic": 175,
+      "c_robot_idx": 175,
+      "money_off": 88524,
+      "note": "ok"
+    },
+    {
+      "num": 187,
+      "rname": "ネェル・アーガマ",
+      "graphic": 176,
+      "c_robot_idx": 176,
+      "money_off": 88586,
+      "note": "multi2"
+    },
+    {
+      "num": 188,
+      "rname": "エンドラ",
+      "graphic": 177,
+      "c_robot_idx": 177,
+      "money_off": 88656,
+      "note": "ok"
+    },
+    {
+      "num": 189,
+      "rname": "サダラーン",
+      "graphic": 178,
+      "c_robot_idx": 178,
+      "money_off": 88722,
+      "note": "ok"
+    },
+    {
+      "num": 190,
+      "rname": "レウルーラ",
+      "graphic": 179,
+      "c_robot_idx": 179,
+      "money_off": 88792,
+      "note": "ok"
+    },
+    {
+      "num": 191,
+      "rname": "ラー・カイラム",
+      "graphic": 180,
+      "c_robot_idx": 180,
+      "money_off": 88862,
+      "note": "ok"
+    },
+    {
+      "num": 192,
+      "rname": "ザムス・ガル",
+      "graphic": 181,
+      "c_robot_idx": 181,
+      "money_off": 88932,
+      "note": "ok"
+    },
+    {
+      "num": 193,
+      "rname": "ガロイカ",
+      "graphic": 182,
+      "c_robot_idx": 182,
+      "money_off": 89002,
+      "note": "ok"
+    },
+    {
+      "num": 194,
+      "rname": "カレイツェド",
+      "graphic": 183,
+      "c_robot_idx": 183,
+      "money_off": 89060,
+      "note": "ok"
+    },
+    {
+      "num": 195,
+      "rname": "レストレイル",
+      "graphic": 184,
+      "c_robot_idx": 184,
+      "money_off": 89130,
+      "note": "ok"
+    },
+    {
+      "num": 196,
+      "rname": "グラシドゥ＝リュ",
+      "graphic": 185,
+      "c_robot_idx": 185,
+      "money_off": 89196,
+      "note": "ok"
+    },
+    {
+      "num": 197,
+      "rname": "レストグランシュ",
+      "graphic": 186,
+      "c_robot_idx": 186,
+      "money_off": 89258,
+      "note": "ok"
+    },
+    {
+      "num": 198,
+      "rname": "ゼラニオ",
+      "graphic": 187,
+      "c_robot_idx": 187,
+      "money_off": 89328,
+      "note": "ok"
+    },
+    {
+      "num": 199,
+      "rname": "ゲイオス＝グルード",
+      "graphic": 188,
+      "c_robot_idx": 188,
+      "money_off": 89394,
+      "note": "ok"
+    },
+    {
+      "num": 200,
+      "rname": "ライグ＝ゲイオス",
+      "graphic": 189,
+      "c_robot_idx": 189,
+      "money_off": 89464,
+      "note": "ok"
+    },
+    {
+      "num": 201,
+      "rname": "バラン＝シュナイル",
+      "graphic": 190,
+      "c_robot_idx": 190,
+      "money_off": 89538,
+      "note": "ok"
+    },
+    {
+      "num": 202,
+      "rname": "エルガイム",
+      "graphic": 191,
+      "c_robot_idx": 191,
+      "money_off": 89604,
+      "note": "ok"
+    },
+    {
+      "num": 203,
+      "rname": "エルガイムｍｋⅡ",
+      "graphic": 192,
+      "c_robot_idx": 192,
+      "money_off": 89674,
+      "note": "ok"
+    },
+    {
+      "num": 204,
+      "rname": "プローラー",
+      "graphic": 193,
+      "c_robot_idx": 193,
+      "money_off": 89748,
+      "note": "ok"
+    },
+    {
+      "num": 205,
+      "rname": "ディザード",
+      "graphic": 194,
+      "c_robot_idx": 194,
+      "money_off": 89814,
+      "note": "ok"
+    },
+    {
+      "num": 206,
+      "rname": "ヌーベルディザード",
+      "graphic": 195,
+      "c_robot_idx": 195,
+      "money_off": 89880,
+      "note": "ok"
+    },
+    {
+      "num": 207,
+      "rname": "オージェ",
+      "graphic": 196,
+      "c_robot_idx": 196,
+      "money_off": 89946,
+      "note": "ok"
+    },
+    {
+      "num": 208,
+      "rname": "オージ",
+      "graphic": 197,
+      "c_robot_idx": 197,
+      "money_off": 90012,
+      "note": "ok"
+    },
+    {
+      "num": 209,
+      "rname": "アシュラテンプル",
+      "graphic": 198,
+      "c_robot_idx": 198,
+      "money_off": 90078,
+      "note": "ok"
+    },
+    {
+      "num": 210,
+      "rname": "カルバリーテンプル",
+      "graphic": 199,
+      "c_robot_idx": 199,
+      "money_off": 90152,
+      "note": "ok"
+    },
+    {
+      "num": 211,
+      "rname": "バッシュ",
+      "graphic": 200,
+      "c_robot_idx": 200,
+      "money_off": 90214,
+      "note": "ok"
+    },
+    {
+      "num": 212,
+      "rname": "アトール",
+      "graphic": 201,
+      "c_robot_idx": 201,
+      "money_off": 90292,
+      "note": "ok"
+    },
+    {
+      "num": 213,
+      "rname": "グルーン",
+      "graphic": 202,
+      "c_robot_idx": 202,
+      "money_off": 90354,
+      "note": "ok"
+    },
+    {
+      "num": 214,
+      "rname": "アローン",
+      "graphic": 203,
+      "c_robot_idx": 203,
+      "money_off": 90424,
+      "note": "ok"
+    },
+    {
+      "num": 215,
+      "rname": "ガイラム",
+      "graphic": 204,
+      "c_robot_idx": 204,
+      "money_off": 90486,
+      "note": "ok"
+    },
+    {
+      "num": 216,
+      "rname": "グライア",
+      "graphic": 205,
+      "c_robot_idx": 205,
+      "money_off": 90544,
+      "note": "ok"
+    },
+    {
+      "num": 217,
+      "rname": "マジンカイザー",
+      "graphic": 206,
+      "c_robot_idx": 206,
+      "money_off": 90602,
+      "note": "ok"
+    },
+    {
+      "num": 218,
+      "rname": "真・ゲッター１",
+      "graphic": 207,
+      "c_robot_idx": 207,
+      "money_off": 90688,
+      "note": "ok"
+    },
+    {
+      "num": 219,
+      "rname": "真・ゲッター２",
+      "graphic": 208,
+      "c_robot_idx": 208,
+      "money_off": 90754,
+      "note": "ok"
+    },
+    {
+      "num": 220,
+      "rname": "真・ゲッター３",
+      "graphic": 209,
+      "c_robot_idx": 209,
+      "money_off": 90820,
+      "note": "ok"
+    },
+    {
+      "num": 221,
+      "rname": "ヒュッケバイン　　　",
+      "graphic": 210,
+      "c_robot_idx": 210,
+      "money_off": 90882,
+      "note": "ok"
+    },
+    {
+      "num": 222,
+      "rname": "グルンガスト　　　　",
+      "graphic": 211,
+      "c_robot_idx": 211,
+      "money_off": 90960,
+      "note": "ok"
+    },
+    {
+      "num": 223,
+      "rname": "ウィングガスト　　　",
+      "graphic": 212,
+      "c_robot_idx": 212,
+      "money_off": 91034,
+      "note": "ok"
+    },
+    {
+      "num": 224,
+      "rname": "ガストランダー　　　",
+      "graphic": 213,
+      "c_robot_idx": 213,
+      "money_off": 91096,
+      "note": "ok"
+    },
+    {
+      "num": 225,
+      "rname": "テキサスマック",
+      "graphic": 214,
+      "c_robot_idx": 214,
+      "money_off": 91158,
+      "note": "ok"
+    },
+    {
+      "num": 226,
+      "rname": "暗黒大将軍",
+      "graphic": 215,
+      "c_robot_idx": 215,
+      "money_off": 91228,
+      "note": "multi3"
+    },
+    {
+      "num": 227,
+      "rname": "戦闘獣ダンテ",
+      "graphic": 216,
+      "c_robot_idx": 216,
+      "money_off": 91290,
+      "note": "ok"
+    },
+    {
+      "num": 228,
+      "rname": "戦闘獣ズガール",
+      "graphic": 217,
+      "c_robot_idx": 217,
+      "money_off": 91348,
+      "note": "ok"
+    },
+    {
+      "num": 229,
+      "rname": "グレイドン",
+      "graphic": 219,
+      "c_robot_idx": 219,
+      "money_off": 91410,
+      "note": "ok"
+    },
+    {
+      "num": 230,
+      "rname": "ガンバスター",
+      "graphic": 220,
+      "c_robot_idx": 220,
+      "money_off": 91472,
+      "note": "ok"
+    },
+    {
+      "num": 231,
+      "rname": "ヱクセリヲン",
+      "graphic": 221,
+      "c_robot_idx": 221,
+      "money_off": 91558,
+      "note": "multi2"
+    },
+    {
+      "num": 232,
+      "rname": "エヴァ零号機",
+      "graphic": 222,
+      "c_robot_idx": 222,
+      "money_off": 91624,
+      "note": "ok"
+    },
+    {
+      "num": 233,
+      "rname": "エヴァ初号機",
+      "graphic": 223,
+      "c_robot_idx": 223,
+      "money_off": 91702,
+      "note": "multi2"
+    },
+    {
+      "num": 234,
+      "rname": "エヴァ弐号機",
+      "graphic": 224,
+      "c_robot_idx": 224,
+      "money_off": 91780,
+      "note": "multi2"
+    },
+    {
+      "num": 235,
+      "rname": "エヴァ参号機",
+      "graphic": 224,
+      "c_robot_idx": 224,
+      "money_off": 91780,
+      "note": "multi2"
+    },
+    {
+      "num": 236,
+      "rname": "イデオン",
+      "graphic": 226,
+      "c_robot_idx": 226,
+      "money_off": 91916,
+      "note": "ok"
+    },
+    {
+      "num": 237,
+      "rname": "ソロシップ",
+      "graphic": 227,
+      "c_robot_idx": 227,
+      "money_off": 91990,
+      "note": "multi2"
+    },
+    {
+      "num": 238,
+      "rname": "ジグ・マック",
+      "graphic": 228,
+      "c_robot_idx": 228,
+      "money_off": 92052,
+      "note": "ok"
+    },
+    {
+      "num": 239,
+      "rname": "ドグ・マック",
+      "graphic": 229,
+      "c_robot_idx": 229,
+      "money_off": 92110,
+      "note": "ok"
+    },
+    {
+      "num": 240,
+      "rname": "ギド・マック",
+      "graphic": 230,
+      "c_robot_idx": 230,
+      "money_off": 92176,
+      "note": "ok"
+    },
+    {
+      "num": 241,
+      "rname": "ガンガ・ルブ",
+      "graphic": 231,
+      "c_robot_idx": 231,
+      "money_off": 92238,
+      "note": "multi3"
+    },
+    {
+      "num": 242,
+      "rname": "ザンザ・ルブ",
+      "graphic": 232,
+      "c_robot_idx": 232,
+      "money_off": 92304,
+      "note": "multi2"
+    },
+    {
+      "num": 243,
+      "rname": "アディゴ",
+      "graphic": 233,
+      "c_robot_idx": 233,
+      "money_off": 92370,
+      "note": "ok"
+    },
+    {
+      "num": 244,
+      "rname": "ガタマン・ザン",
+      "graphic": 234,
+      "c_robot_idx": 234,
+      "money_off": 92440,
+      "note": "ok"
+    },
+    {
+      "num": 245,
+      "rname": "ガブロ・ザン",
+      "graphic": 235,
+      "c_robot_idx": 235,
+      "money_off": 92494,
+      "note": "multi3"
+    },
+    {
+      "num": 246,
+      "rname": "ドロワ・ザン",
+      "graphic": 236,
+      "c_robot_idx": 236,
+      "money_off": 92556,
+      "note": "multi2"
+    },
+    {
+      "num": 247,
+      "rname": "ガドモア・ザン",
+      "graphic": 237,
+      "c_robot_idx": 237,
+      "money_off": 92618,
+      "note": "ok"
+    },
+    {
+      "num": 248,
+      "rname": "デッカ・バウ",
+      "graphic": 238,
+      "c_robot_idx": 238,
+      "money_off": 92676,
+      "note": "ok"
+    },
+    {
+      "num": 249,
+      "rname": "ゴンド・バウ",
+      "graphic": 239,
+      "c_robot_idx": 239,
+      "money_off": 92738,
+      "note": "ok"
+    },
+    {
+      "num": 250,
+      "rname": "シャイニングガンダム",
+      "graphic": 240,
+      "c_robot_idx": 240,
+      "money_off": 92800,
+      "note": "multi2"
+    },
+    {
+      "num": 251,
+      "rname": "シャイニングガンダムＳ",
+      "graphic": 240,
+      "c_robot_idx": 240,
+      "money_off": 92800,
+      "note": "multi2"
+    },
+    {
+      "num": 252,
+      "rname": "ゴッドガンダム",
+      "graphic": 242,
+      "c_robot_idx": 242,
+      "money_off": 92944,
+      "note": "multi5"
+    },
+    {
+      "num": 253,
+      "rname": "ゴッドガンダムＨ",
+      "graphic": 242,
+      "c_robot_idx": 242,
+      "money_off": 92944,
+      "note": "multi5"
+    },
+    {
+      "num": 254,
+      "rname": "ライジングガンダム",
+      "graphic": 244,
+      "c_robot_idx": 244,
+      "money_off": 93104,
+      "note": "ok"
+    },
+    {
+      "num": 255,
+      "rname": "ノーベルガンダム",
+      "graphic": 245,
+      "c_robot_idx": 245,
+      "money_off": 93178,
+      "note": "multi2"
+    },
+    {
+      "num": 256,
+      "rname": "ノーベルガンダムＢ",
+      "graphic": 245,
+      "c_robot_idx": 245,
+      "money_off": 93178,
+      "note": "multi2"
+    },
+    {
+      "num": 257,
+      "rname": "マスターガンダム",
+      "graphic": 247,
+      "c_robot_idx": 247,
+      "money_off": 93310,
+      "note": "ok"
+    },
+    {
+      "num": 258,
+      "rname": "クーロンガンダム",
+      "graphic": 248,
+      "c_robot_idx": 248,
+      "money_off": 93396,
+      "note": "ok"
+    },
+    {
+      "num": 259,
+      "rname": "風雲再起",
+      "graphic": 249,
+      "c_robot_idx": 249,
+      "money_off": 93462,
+      "note": "ok"
+    },
+    {
+      "num": 260,
+      "rname": "ガンダムヘブンズソード",
+      "graphic": 250,
+      "c_robot_idx": 250,
+      "money_off": 93516,
+      "note": "ok"
+    },
+    {
+      "num": 261,
+      "rname": "ガンダムヘブンズソード",
+      "graphic": 251,
+      "c_robot_idx": 251,
+      "money_off": 93578,
+      "note": "ok"
+    },
+    {
+      "num": 262,
+      "rname": "グランドガンダム",
+      "graphic": 252,
+      "c_robot_idx": 252,
+      "money_off": 93644,
+      "note": "ok"
+    },
+    {
+      "num": 263,
+      "rname": "グランドガンダム",
+      "graphic": 253,
+      "c_robot_idx": 253,
+      "money_off": 93706,
+      "note": "ok"
+    },
+    {
+      "num": 264,
+      "rname": "ウォルターガンダム",
+      "graphic": 254,
+      "c_robot_idx": 254,
+      "money_off": 93764,
+      "note": "multi5"
+    },
+    {
+      "num": 265,
+      "rname": "ウォルターガンダム",
+      "graphic": 254,
+      "c_robot_idx": 254,
+      "money_off": 93764,
+      "note": "multi5"
+    },
+    {
+      "num": 266,
+      "rname": "ウォルターガンダムＢ",
+      "graphic": 254,
+      "c_robot_idx": 254,
+      "money_off": 93764,
+      "note": "multi5"
+    },
+    {
+      "num": 267,
+      "rname": "デビルガンダム",
+      "graphic": 257,
+      "c_robot_idx": 257,
+      "money_off": 93938,
+      "note": "ok"
+    },
+    {
+      "num": 268,
+      "rname": "デビルガンダム",
+      "graphic": 258,
+      "c_robot_idx": 258,
+      "money_off": 94008,
+      "note": "ok"
+    },
+    {
+      "num": 269,
+      "rname": "デビルガンダム",
+      "graphic": 259,
+      "c_robot_idx": 259,
+      "money_off": 94074,
+      "note": "multi2"
+    },
+    {
+      "num": 270,
+      "rname": "ガンダムシュピーゲル",
+      "graphic": 260,
+      "c_robot_idx": 260,
+      "money_off": 94136,
+      "note": "ok"
+    },
+    {
+      "num": 271,
+      "rname": "ウイングガンダム",
+      "graphic": 261,
+      "c_robot_idx": 261,
+      "money_off": 94206,
+      "note": "multi2"
+    },
+    {
+      "num": 272,
+      "rname": "ウイングガンダム（バード）",
+      "graphic": 262,
+      "c_robot_idx": 262,
+      "money_off": 94276,
+      "note": "ok"
+    },
+    {
+      "num": 273,
+      "rname": "ウイングガンダムゼロ",
+      "graphic": 263,
+      "c_robot_idx": 263,
+      "money_off": 94338,
+      "note": "ok"
+    },
+    {
+      "num": 274,
+      "rname": "ウイングガンダムゼロ（バード）",
+      "graphic": 264,
+      "c_robot_idx": 264,
+      "money_off": 94412,
+      "note": "ok"
+    },
+    {
+      "num": 275,
+      "rname": "ガンダムデスサイズ",
+      "graphic": 261,
+      "c_robot_idx": 261,
+      "money_off": 94206,
+      "note": "multi2"
+    },
+    {
+      "num": 276,
+      "rname": "ガンダムデスサイズヘル",
+      "graphic": 266,
+      "c_robot_idx": 266,
+      "money_off": 94544,
+      "note": "ok"
+    },
+    {
+      "num": 277,
+      "rname": "ガンダムサンドロック",
+      "graphic": 267,
+      "c_robot_idx": 267,
+      "money_off": 94606,
+      "note": "multi2"
+    },
+    {
+      "num": 278,
+      "rname": "ガンダムサンドロック改",
+      "graphic": 268,
+      "c_robot_idx": 268,
+      "money_off": 94676,
+      "note": "multi2"
+    },
+    {
+      "num": 279,
+      "rname": "ガンダムヘビーアームズ",
+      "graphic": 269,
+      "c_robot_idx": 269,
+      "money_off": 94746,
+      "note": "ok"
+    },
+    {
+      "num": 280,
+      "rname": "ガンダムヘビーアームズ改",
+      "graphic": 270,
+      "c_robot_idx": 270,
+      "money_off": 94824,
+      "note": "ok"
+    },
+    {
+      "num": 281,
+      "rname": "シェンロンガンダム",
+      "graphic": 267,
+      "c_robot_idx": 267,
+      "money_off": 94606,
+      "note": "multi2"
+    },
+    {
+      "num": 282,
+      "rname": "アルトロンガンダム",
+      "graphic": 268,
+      "c_robot_idx": 268,
+      "money_off": 94676,
+      "note": "multi2"
+    },
+    {
+      "num": 283,
+      "rname": "トールギス",
+      "graphic": 273,
+      "c_robot_idx": 273,
+      "money_off": 95042,
+      "note": "ok"
+    },
+    {
+      "num": 284,
+      "rname": "トールギスⅡ",
+      "graphic": 274,
+      "c_robot_idx": 274,
+      "money_off": 95100,
+      "note": "ok"
+    },
+    {
+      "num": 285,
+      "rname": "ガンダムエピオン",
+      "graphic": 275,
+      "c_robot_idx": 275,
+      "money_off": 95158,
+      "note": "ok"
+    },
+    {
+      "num": 286,
+      "rname": "ガンダムエピオン（飛行型）",
+      "graphic": 276,
+      "c_robot_idx": 276,
+      "money_off": 95216,
+      "note": "ok"
+    },
+    {
+      "num": 287,
+      "rname": "エアリーズ",
+      "graphic": 277,
+      "c_robot_idx": 277,
+      "money_off": 95270,
+      "note": "ok"
+    },
+    {
+      "num": 288,
+      "rname": "メリクリウス",
+      "graphic": 278,
+      "c_robot_idx": 278,
+      "money_off": 95328,
+      "note": "multi2"
+    },
+    {
+      "num": 289,
+      "rname": "ヴァイエイト",
+      "graphic": 278,
+      "c_robot_idx": 278,
+      "money_off": 95328,
+      "note": "multi2"
+    },
+    {
+      "num": 290,
+      "rname": "トーラス",
+      "graphic": 280,
+      "c_robot_idx": 280,
+      "money_off": 95440,
+      "note": "multi2"
+    },
+    {
+      "num": 291,
+      "rname": "トーラス（飛行型）",
+      "graphic": 315,
+      "c_robot_idx": 315,
+      "money_off": 95494,
+      "note": "multi2"
+    },
+    {
+      "num": 292,
+      "rname": "オーグバリュー",
+      "graphic": 281,
+      "c_robot_idx": 281,
+      "money_off": 95548,
+      "note": "ok"
+    },
+    {
+      "num": 293,
+      "rname": "ゼイドラム",
+      "graphic": 282,
+      "c_robot_idx": 282,
+      "money_off": 95622,
+      "note": "ok"
+    },
+    {
+      "num": 294,
+      "rname": "ビュードリファー",
+      "graphic": 283,
+      "c_robot_idx": 283,
+      "money_off": 95688,
+      "note": "ok"
+    },
+    {
+      "num": 295,
+      "rname": "グレイターキンⅡ",
+      "graphic": 284,
+      "c_robot_idx": 284,
+      "money_off": 95758,
+      "note": "ok"
+    },
+    {
+      "num": 296,
+      "rname": "第３使徒サキエル",
+      "graphic": 285,
+      "c_robot_idx": 285,
+      "money_off": 95832,
+      "note": "ok"
+    },
+    {
+      "num": 297,
+      "rname": "第４使徒シャムシェル",
+      "graphic": 286,
+      "c_robot_idx": 286,
+      "money_off": 95890,
+      "note": "ok"
+    },
+    {
+      "num": 298,
+      "rname": "第５使徒ラミエル",
+      "graphic": 287,
+      "c_robot_idx": 287,
+      "money_off": 95944,
+      "note": "multi2"
+    },
+    {
+      "num": 299,
+      "rname": "第６使徒ガギエル",
+      "graphic": 288,
+      "c_robot_idx": 288,
+      "money_off": 95998,
+      "note": "ok"
+    },
+    {
+      "num": 300,
+      "rname": "第１４使徒ゼルエル",
+      "graphic": 289,
+      "c_robot_idx": 289,
+      "money_off": 96052,
+      "note": "ok"
+    },
+    {
+      "num": 301,
+      "rname": "マグマ獣デモン",
+      "graphic": 290,
+      "c_robot_idx": 290,
+      "money_off": 96110,
+      "note": "ok"
+    },
+    {
+      "num": 302,
+      "rname": "ロッグ・マック",
+      "graphic": 291,
+      "c_robot_idx": 291,
+      "money_off": 96176,
+      "note": "ok"
+    },
+    {
+      "num": 303,
+      "rname": "シズラー・ブラック",
+      "graphic": 292,
+      "c_robot_idx": 292,
+      "money_off": 96238,
+      "note": "ok"
+    },
+    {
+      "num": 304,
+      "rname": "ブラックウィングＮ",
+      "graphic": 293,
+      "c_robot_idx": 293,
+      "money_off": 96316,
+      "note": "ok"
+    },
+    {
+      "num": 305,
+      "rname": "ブラックウィングＨ",
+      "graphic": 294,
+      "c_robot_idx": 294,
+      "money_off": 96378,
+      "note": "ok"
+    },
+    {
+      "num": 306,
+      "rname": "ドモン＝カッシュ",
+      "graphic": 321,
+      "c_robot_idx": 321,
+      "money_off": 96444,
+      "note": "ok"
+    },
+    {
+      "num": 307,
+      "rname": "マスター＝アジア",
+      "graphic": 322,
+      "c_robot_idx": 322,
+      "money_off": 96506,
+      "note": "ok"
+    },
+    {
+      "num": 308,
+      "rname": "エアリーズ",
+      "graphic": 314,
+      "c_robot_idx": 314,
+      "money_off": 96568,
+      "note": "ok"
+    },
+    {
+      "num": 309,
+      "rname": "オレアナ",
+      "graphic": 318,
+      "c_robot_idx": 318,
+      "money_off": 96626,
+      "note": "ok"
+    },
+    {
+      "num": 310,
+      "rname": "アウドムラ",
+      "graphic": 307,
+      "c_robot_idx": 307,
+      "money_off": 96684,
+      "note": "ok"
+    },
+    {
+      "num": 311,
+      "rname": "デビルガンダム",
+      "graphic": 320,
+      "c_robot_idx": 320,
+      "money_off": 96746,
+      "note": "multi2"
+    },
+    {
+      "num": 312,
+      "rname": "ドロス",
+      "graphic": 323,
+      "c_robot_idx": 323,
+      "money_off": 96808,
+      "note": "ok"
+    },
+    {
+      "num": 313,
+      "rname": "ジ・Ｏ",
+      "graphic": 325,
+      "c_robot_idx": 325,
+      "money_off": 96874,
+      "note": "multi3"
+    },
+    {
+      "num": 314,
+      "rname": "ビグザム",
+      "graphic": 324,
+      "c_robot_idx": 324,
+      "money_off": 96940,
+      "note": "ok"
+    },
+    {
+      "num": 315,
+      "rname": "キングアロー",
+      "graphic": 0,
+      "c_robot_idx": 0,
+      "money_off": 97006,
+      "note": "multi21"
+    },
+    {
+      "num": 316,
+      "rname": "ジャックナイト",
+      "graphic": 0,
+      "c_robot_idx": 0,
+      "money_off": 97006,
+      "note": "multi21"
+    },
+    {
+      "num": 317,
+      "rname": "クィーンローズ",
+      "graphic": 0,
+      "c_robot_idx": 0,
+      "money_off": 97006,
+      "note": "multi21"
+    },
+    {
+      "num": 318,
+      "rname": "エヴァ初号機",
+      "graphic": 223,
+      "c_robot_idx": 223,
+      "money_off": 91702,
+      "note": "multi2"
+    },
+    {
+      "num": 319,
+      "rname": "ゲシュペンストｍｋⅡ",
+      "graphic": 73,
+      "c_robot_idx": 73,
+      "money_off": 97222,
+      "note": "ok"
+    },
+    {
+      "num": 320,
+      "rname": "ゲッタードラゴン",
+      "graphic": 27,
+      "c_robot_idx": 27,
+      "money_off": 78054,
+      "note": "multi2"
+    },
+    {
+      "num": 321,
+      "rname": "ボスボロット",
+      "graphic": 35,
+      "c_robot_idx": 35,
+      "money_off": 97366,
+      "note": "ok"
+    },
+    {
+      "num": 322,
+      "rname": "アッシマー",
+      "graphic": 83,
+      "c_robot_idx": 83,
+      "money_off": 97432,
+      "note": "ok"
+    },
+    {
+      "num": 323,
+      "rname": "アッシマー（ＭＡ）",
+      "graphic": 84,
+      "c_robot_idx": 84,
+      "money_off": 97490,
+      "note": "ok"
+    },
+    {
+      "num": 324,
+      "rname": "ハンブラビ",
+      "graphic": 81,
+      "c_robot_idx": 81,
+      "money_off": 97544,
+      "note": "ok"
+    },
+    {
+      "num": 325,
+      "rname": "ハンブラビ（ＭＡ）",
+      "graphic": 82,
+      "c_robot_idx": 82,
+      "money_off": 97610,
+      "note": "ok"
+    },
+    {
+      "num": 326,
+      "rname": "レプラカーン",
+      "graphic": 148,
+      "c_robot_idx": 148,
+      "money_off": 97664,
+      "note": "ok"
+    },
+    {
+      "num": 327,
+      "rname": "ハイパーレプラカーン",
+      "graphic": 149,
+      "c_robot_idx": 149,
+      "money_off": 97750,
+      "note": "ok"
+    },
+    {
+      "num": 328,
+      "rname": "ライネック",
+      "graphic": 152,
+      "c_robot_idx": 152,
+      "money_off": 97836,
+      "note": "ok"
+    },
+    {
+      "num": 329,
+      "rname": "ハイパーライネック",
+      "graphic": 153,
+      "c_robot_idx": 153,
+      "money_off": 97910,
+      "note": "ok"
+    },
+    {
+      "num": 330,
+      "rname": "ガラバ",
+      "graphic": 155,
+      "c_robot_idx": 155,
+      "money_off": 97984,
+      "note": "ok"
+    },
+    {
+      "num": 331,
+      "rname": "ハイパーガラバ",
+      "graphic": 156,
+      "c_robot_idx": 156,
+      "money_off": 98050,
+      "note": "ok"
+    },
+    {
+      "num": 332,
+      "rname": "ウイングゼロカスタム",
+      "graphic": 327,
+      "c_robot_idx": 327,
+      "money_off": 98124,
+      "note": "ok"
+    },
+    {
+      "num": 333,
+      "rname": "トールギスⅢ",
+      "graphic": 336,
+      "c_robot_idx": 336,
+      "money_off": 98194,
+      "note": "ok"
+    },
+    {
+      "num": 334,
+      "rname": "量産型νガンダム",
+      "graphic": 342,
+      "c_robot_idx": 342,
+      "money_off": 98260,
+      "note": "multi2"
+    },
+    {
+      "num": 335,
+      "rname": "量産型νガンダム",
+      "graphic": 342,
+      "c_robot_idx": 342,
+      "money_off": 98260,
+      "note": "multi2"
+    },
+    {
+      "num": 336,
+      "rname": "コアブースター",
+      "graphic": 328,
+      "c_robot_idx": 328,
+      "money_off": 98420,
+      "note": "ok"
+    },
+    {
+      "num": 337,
+      "rname": "ザクⅢ",
+      "graphic": 334,
+      "c_robot_idx": 334,
+      "money_off": 98486,
+      "note": "ok"
+    },
+    {
+      "num": 338,
+      "rname": "ザクⅢ改",
+      "graphic": 335,
+      "c_robot_idx": 335,
+      "money_off": 98552,
+      "note": "ok"
+    },
+    {
+      "num": 339,
+      "rname": "フルアーマー百式改",
+      "graphic": 333,
+      "c_robot_idx": 333,
+      "money_off": 98622,
+      "note": "ok"
+    },
+    {
+      "num": 340,
+      "rname": "シャア専用ザクⅡ",
+      "graphic": 330,
+      "c_robot_idx": 330,
+      "money_off": 98696,
+      "note": "ok"
+    },
+    {
+      "num": 341,
+      "rname": "キュベレイｍｋⅡ",
+      "graphic": 104,
+      "c_robot_idx": 104,
+      "money_off": 83576,
+      "note": "multi2"
+    },
+    {
+      "num": 342,
+      "rname": "バウンド・ドック",
+      "graphic": 331,
+      "c_robot_idx": 331,
+      "money_off": 98832,
+      "note": "ok"
+    },
+    {
+      "num": 343,
+      "rname": "バウンド・ドック（ＭＡ）",
+      "graphic": 332,
+      "c_robot_idx": 332,
+      "money_off": 98894,
+      "note": "ok"
+    },
+    {
+      "num": 344,
+      "rname": "Ｇ・キャノン",
+      "graphic": 337,
+      "c_robot_idx": 337,
+      "money_off": 98952,
+      "note": "ok"
+    },
+    {
+      "num": 345,
+      "rname": "ホエール",
+      "graphic": 341,
+      "c_robot_idx": 341,
+      "money_off": 99022,
+      "note": "ok"
+    },
+    {
+      "num": 346,
+      "rname": "サージェ・オーパス",
+      "graphic": 338,
+      "c_robot_idx": 338,
+      "money_off": 99076,
+      "note": "ok"
+    },
+    {
+      "num": 347,
+      "rname": "ガルボ・ジック",
+      "graphic": 343,
+      "c_robot_idx": 343,
+      "money_off": 99130,
+      "note": "ok"
+    },
+    {
+      "num": 348,
+      "rname": "ビルゴ",
+      "graphic": 352,
+      "c_robot_idx": 352,
+      "money_off": 99196,
+      "note": "ok"
+    },
+    {
+      "num": 349,
+      "rname": "ビルゴⅡ",
+      "graphic": 353,
+      "c_robot_idx": 353,
+      "money_off": 99254,
+      "note": "ok"
+    },
+    {
+      "num": 350,
+      "rname": "トーラス",
+      "graphic": 354,
+      "c_robot_idx": 354,
+      "money_off": 99316,
+      "note": "ok"
+    },
+    {
+      "num": 351,
+      "rname": "トーラス（飛行型）",
+      "graphic": 355,
+      "c_robot_idx": 355,
+      "money_off": 99370,
+      "note": "ok"
+    },
+    {
+      "num": 352,
+      "rname": "ダンバイン",
+      "graphic": 41,
+      "c_robot_idx": 41,
+      "money_off": 79506,
+      "note": "multi2"
+    },
+    {
+      "num": 353,
+      "rname": "ビルバイン",
+      "graphic": 42,
+      "c_robot_idx": 42,
+      "money_off": 79576,
+      "note": "multi2"
+    },
+    {
+      "num": 354,
+      "rname": "ウイングキャリバー",
+      "graphic": 43,
+      "c_robot_idx": 43,
+      "money_off": 79654,
+      "note": "multi2"
+    },
+    {
+      "num": 355,
+      "rname": "バウ（ＭＳ）",
+      "graphic": 347,
+      "c_robot_idx": 347,
+      "money_off": 99630,
+      "note": "ok"
+    },
+    {
+      "num": 356,
+      "rname": "バウ（ＭＡ）",
+      "graphic": 348,
+      "c_robot_idx": 348,
+      "money_off": 99696,
+      "note": "ok"
+    },
+    {
+      "num": 357,
+      "rname": "マスターガンダム（騎乗）",
+      "graphic": 349,
+      "c_robot_idx": 349,
+      "money_off": 99758,
+      "note": "multi2"
+    },
+    {
+      "num": 358,
+      "rname": "ゴッドガンダム（騎乗）",
+      "graphic": 242,
+      "c_robot_idx": 242,
+      "money_off": 92944,
+      "note": "multi5"
+    },
+    {
+      "num": 359,
+      "rname": "グランドマスターガンダム",
+      "graphic": 351,
+      "c_robot_idx": 351,
+      "money_off": 99934,
+      "note": "ok"
+    },
+    {
+      "num": 360,
+      "rname": "ネェル・アーガマ",
+      "graphic": 176,
+      "c_robot_idx": 176,
+      "money_off": 88586,
+      "note": "multi2"
+    },
+    {
+      "num": 361,
+      "rname": "マスターガンダム",
+      "graphic": 247,
+      "c_robot_idx": 247,
+      "money_off": 100074,
+      "note": "ok"
+    },
+    {
+      "num": 362,
+      "rname": "グール",
+      "graphic": 138,
+      "c_robot_idx": 138,
+      "money_off": 85810,
+      "note": "multi3"
+    },
+    {
+      "num": 363,
+      "rname": "グール",
+      "graphic": 138,
+      "c_robot_idx": 138,
+      "money_off": 85810,
+      "note": "multi3"
+    },
+    {
+      "num": 364,
+      "rname": "ゴラオン",
+      "graphic": 303,
+      "c_robot_idx": 303,
+      "money_off": 87356,
+      "note": "multi2"
+    },
+    {
+      "num": 365,
+      "rname": "第５使徒ラミエル",
+      "graphic": 287,
+      "c_robot_idx": 287,
+      "money_off": 95944,
+      "note": "multi2"
+    },
+    {
+      "num": 366,
+      "rname": "マスターガンダム（騎乗）",
+      "graphic": 349,
+      "c_robot_idx": 349,
+      "money_off": 100412,
+      "note": "ok"
+    },
+    {
+      "num": 367,
+      "rname": "マスターガンダム",
+      "graphic": 349,
+      "c_robot_idx": 349,
+      "money_off": 99758,
+      "note": "multi2"
+    },
+    {
+      "num": 368,
+      "rname": "ゴッドガンダム（騎乗）",
+      "graphic": 350,
+      "c_robot_idx": 350,
+      "money_off": 100584,
+      "note": "ok"
+    },
+    {
+      "num": 369,
+      "rname": "ゴッドガンダム",
+      "graphic": 242,
+      "c_robot_idx": 242,
+      "money_off": 92944,
+      "note": "multi5"
+    },
+    {
+      "num": 370,
+      "rname": "ゴッドガンダムＨ",
+      "graphic": 242,
+      "c_robot_idx": 242,
+      "money_off": 92944,
+      "note": "multi5"
+    },
+    {
+      "num": 371,
+      "rname": "ガブロ・ザン",
+      "graphic": 235,
+      "c_robot_idx": 235,
+      "money_off": 92494,
+      "note": "multi3"
+    },
+    {
+      "num": 372,
+      "rname": "ガブロ・ザン",
+      "graphic": 235,
+      "c_robot_idx": 235,
+      "money_off": 92494,
+      "note": "multi3"
+    },
+    {
+      "num": 373,
+      "rname": "ガンガ・ルブ",
+      "graphic": 231,
+      "c_robot_idx": 231,
+      "money_off": 92238,
+      "note": "multi3"
+    },
+    {
+      "num": 374,
+      "rname": "ガンガ・ルブ",
+      "graphic": 231,
+      "c_robot_idx": 231,
+      "money_off": 92238,
+      "note": "multi3"
+    },
+    {
+      "num": 375,
+      "rname": "ガザＣ（ＭＳ）",
+      "graphic": 356,
+      "c_robot_idx": 356,
+      "money_off": 101090,
+      "note": "ok"
+    },
+    {
+      "num": 376,
+      "rname": "ガザＣ（ＭＡ）",
+      "graphic": 357,
+      "c_robot_idx": 357,
+      "money_off": 101152,
+      "note": "ok"
+    },
+    {
+      "num": 377,
+      "rname": "ガザＤ（ＭＳ）",
+      "graphic": 358,
+      "c_robot_idx": 358,
+      "money_off": 101210,
+      "note": "ok"
+    },
+    {
+      "num": 378,
+      "rname": "ガザＤ（ＭＡ）",
+      "graphic": 359,
+      "c_robot_idx": 359,
+      "money_off": 101276,
+      "note": "ok"
+    },
+    {
+      "num": 379,
+      "rname": "ギャプラン（ＭＳ）",
+      "graphic": 360,
+      "c_robot_idx": 360,
+      "money_off": 101338,
+      "note": "ok"
+    },
+    {
+      "num": 380,
+      "rname": "ギャプラン（ＭＡ）",
+      "graphic": 361,
+      "c_robot_idx": 361,
+      "money_off": 101396,
+      "note": "ok"
+    },
+    {
+      "num": 381,
+      "rname": "ジャムルフィン（ＭＳ）",
+      "graphic": 362,
+      "c_robot_idx": 362,
+      "money_off": 101450,
+      "note": "ok"
+    },
+    {
+      "num": 382,
+      "rname": "ジャムルフィン（ＭＡ）",
+      "graphic": 363,
+      "c_robot_idx": 363,
+      "money_off": 101512,
+      "note": "ok"
+    },
+    {
+      "num": 383,
+      "rname": "ガ・ゾウム（ＭＳ）",
+      "graphic": 364,
+      "c_robot_idx": 364,
+      "money_off": 101574,
+      "note": "ok"
+    },
+    {
+      "num": 384,
+      "rname": "ガ・ゾウム（ＭＡ）",
+      "graphic": 365,
+      "c_robot_idx": 365,
+      "money_off": 101640,
+      "note": "ok"
+    },
+    {
+      "num": 385,
+      "rname": "ゲルググＪ",
+      "graphic": 366,
+      "c_robot_idx": 366,
+      "money_off": 101702,
+      "note": "ok"
+    },
+    {
+      "num": 386,
+      "rname": "バウンド・ドック（ＭＳ）",
+      "graphic": 367,
+      "c_robot_idx": 367,
+      "money_off": 101756,
+      "note": "ok"
+    },
+    {
+      "num": 387,
+      "rname": "バウンド・ドック（ＭＡ）",
+      "graphic": 368,
+      "c_robot_idx": 368,
+      "money_off": 101818,
+      "note": "ok"
+    },
+    {
+      "num": 388,
+      "rname": "カルバリーテンプル",
+      "graphic": 199,
+      "c_robot_idx": 199,
+      "money_off": 101876,
+      "note": "ok"
+    },
+    {
+      "num": 389,
+      "rname": "暗黒大将軍",
+      "graphic": 215,
+      "c_robot_idx": 215,
+      "money_off": 91228,
+      "note": "multi3"
+    },
+    {
+      "num": 390,
+      "rname": "暗黒大将軍",
+      "graphic": 215,
+      "c_robot_idx": 215,
+      "money_off": 91228,
+      "note": "multi3"
+    },
+    {
+      "num": 391,
+      "rname": "アーガマ（バルーンダミー）",
+      "graphic": 174,
+      "c_robot_idx": 174,
+      "money_off": 102062,
+      "note": "multi4"
+    },
+    {
+      "num": 392,
+      "rname": "ボール（バルーンダミー）",
+      "graphic": 174,
+      "c_robot_idx": 174,
+      "money_off": 102062,
+      "note": "multi4"
+    },
+    {
+      "num": 393,
+      "rname": "ネモ（バルーンダミー）",
+      "graphic": 174,
+      "c_robot_idx": 174,
+      "money_off": 102062,
+      "note": "multi4"
+    },
+    {
+      "num": 394,
+      "rname": "ＧＭⅢ（バルーンダミー）",
+      "graphic": 174,
+      "c_robot_idx": 174,
+      "money_off": 102062,
+      "note": "multi4"
+    },
+    {
+      "num": 395,
+      "rname": "ＧＰー０２Ａサイサリス",
+      "graphic": 13,
+      "c_robot_idx": 13,
+      "money_off": 102278,
+      "note": "ok"
+    },
+    {
+      "num": 396,
+      "rname": "ノイエ・ジール",
+      "graphic": 102,
+      "c_robot_idx": 102,
+      "money_off": 102344,
+      "note": "ok"
+    },
+    {
+      "num": 397,
+      "rname": "ヌーベルディザード",
+      "graphic": 195,
+      "c_robot_idx": 195,
+      "money_off": 102418,
+      "note": "ok"
+    },
+    {
+      "num": 398,
+      "rname": "アシュラテンプル",
+      "graphic": 198,
+      "c_robot_idx": 198,
+      "money_off": 102484,
+      "note": "ok"
+    },
+    {
+      "num": 399,
+      "rname": "グルーン",
+      "graphic": 202,
+      "c_robot_idx": 202,
+      "money_off": 102558,
+      "note": "ok"
+    },
+    {
+      "num": 400,
+      "rname": "ハンブラビ（ＭＳ）",
+      "graphic": 81,
+      "c_robot_idx": 81,
+      "money_off": 102628,
+      "note": "ok"
+    },
+    {
+      "num": 401,
+      "rname": "ハンブラビ（ＭＡ）",
+      "graphic": 82,
+      "c_robot_idx": 82,
+      "money_off": 102698,
+      "note": "ok"
+    },
+    {
+      "num": 402,
+      "rname": "ヤクト・ドーガ",
+      "graphic": 118,
+      "c_robot_idx": 118,
+      "money_off": 102752,
+      "note": "ok"
+    },
+    {
+      "num": 403,
+      "rname": "サザビー",
+      "graphic": 119,
+      "c_robot_idx": 119,
+      "money_off": 102826,
+      "note": "ok"
+    },
+    {
+      "num": 404,
+      "rname": "ライネック",
+      "graphic": 152,
+      "c_robot_idx": 152,
+      "money_off": 102900,
+      "note": "ok"
+    },
+    {
+      "num": 405,
+      "rname": "アトール",
+      "graphic": 201,
+      "c_robot_idx": 201,
+      "money_off": 102974,
+      "note": "ok"
+    },
+    {
+      "num": 406,
+      "rname": "トーラス",
+      "graphic": 280,
+      "c_robot_idx": 280,
+      "money_off": 95440,
+      "note": "multi2"
+    },
+    {
+      "num": 407,
+      "rname": "トーラス",
+      "graphic": 315,
+      "c_robot_idx": 315,
+      "money_off": 95494,
+      "note": "multi2"
+    },
+    {
+      "num": 408,
+      "rname": "ジ・Ｏ",
+      "graphic": 325,
+      "c_robot_idx": 325,
+      "money_off": 96874,
+      "note": "multi3"
+    },
+    {
+      "num": 409,
+      "rname": "ジ・Ｏ",
+      "graphic": 325,
+      "c_robot_idx": 325,
+      "money_off": 96874,
+      "note": "multi3"
+    },
+    {
+      "num": 410,
+      "rname": "ヴァルシオン",
+      "graphic": 146,
+      "c_robot_idx": 146,
+      "money_off": 86318,
+      "note": "multi3"
+    },
+    {
+      "num": 411,
+      "rname": "ヴァルシオン",
+      "graphic": 146,
+      "c_robot_idx": 146,
+      "money_off": 86318,
+      "note": "multi3"
+    },
+    {
+      "num": 412,
+      "rname": "ウォルターガンダムＢ",
+      "graphic": 254,
+      "c_robot_idx": 254,
+      "money_off": 93764,
+      "note": "multi5"
+    },
+    {
+      "num": 413,
+      "rname": "ウォルターガンダムＢ",
+      "graphic": 254,
+      "c_robot_idx": 254,
+      "money_off": 93764,
+      "note": "multi5"
+    },
+    {
+      "num": 414,
+      "rname": "メリクリウス",
+      "graphic": 278,
+      "c_robot_idx": 278,
+      "money_off": 103508,
+      "note": "ok"
+    },
+    {
+      "num": 415,
+      "rname": "ヴァイエイト",
+      "graphic": 279,
+      "c_robot_idx": 279,
+      "money_off": 103566,
+      "note": "ok"
+    },
+    {
+      "num": 416,
+      "rname": "トーラス",
+      "graphic": 280,
+      "c_robot_idx": 280,
+      "money_off": 103620,
+      "note": "multi2"
+    },
+    {
+      "num": 417,
+      "rname": "トーラス（飛行型）",
+      "graphic": 280,
+      "c_robot_idx": 280,
+      "money_off": 103620,
+      "note": "multi2"
+    },
+    {
+      "num": 418,
+      "rname": "ビルゴ",
+      "graphic": 352,
+      "c_robot_idx": 352,
+      "money_off": 103728,
+      "note": "ok"
+    },
+    {
+      "num": 419,
+      "rname": "ビルゴⅡ",
+      "graphic": 353,
+      "c_robot_idx": 353,
+      "money_off": 103786,
+      "note": "ok"
+    },
+    {
+      "num": 420,
+      "rname": "ヱクセリヲン",
+      "graphic": 221,
+      "c_robot_idx": 221,
+      "money_off": 91558,
+      "note": "multi2"
+    },
+    {
+      "num": 421,
+      "rname": "ソロシップ",
+      "graphic": 227,
+      "c_robot_idx": 227,
+      "money_off": 91990,
+      "note": "multi2"
+    },
+    {
+      "num": 422,
+      "rname": "ドロワ・ザン",
+      "graphic": 236,
+      "c_robot_idx": 236,
+      "money_off": 92556,
+      "note": "multi2"
+    },
+    {
+      "num": 423,
+      "rname": "ザンザ・ルブ",
+      "graphic": 232,
+      "c_robot_idx": 232,
+      "money_off": 92304,
+      "note": "multi2"
+    },
+    {
+      "num": 424,
+      "rname": "デビルガンダム",
+      "graphic": 259,
+      "c_robot_idx": 259,
+      "money_off": 94074,
+      "note": "multi2"
+    },
+    {
+      "num": 425,
+      "rname": "デビルガンダム",
+      "graphic": 320,
+      "c_robot_idx": 320,
+      "money_off": 96746,
+      "note": "multi2"
+    },
+    {
+      "num": 426,
+      "rname": "エヴァ参号機",
+      "graphic": 225,
+      "c_robot_idx": 225,
+      "money_off": 104228,
+      "note": "multi2"
+    },
+    {
+      "num": 427,
+      "rname": "エヴァ参号機",
+      "graphic": 225,
+      "c_robot_idx": 225,
+      "money_off": 104228,
+      "note": "multi2"
+    },
+    {
+      "num": 428,
+      "rname": "ガブスレイ",
+      "graphic": 88,
+      "c_robot_idx": 88,
+      "money_off": 104344,
+      "note": "ok"
+    },
+    {
+      "num": 429,
+      "rname": "ガブスレイ（ＭＡ）",
+      "graphic": 89,
+      "c_robot_idx": 89,
+      "money_off": 104406,
+      "note": "ok"
+    }
+  ]
+}
