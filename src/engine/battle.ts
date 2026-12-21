@@ -1,5 +1,15 @@
 import { systems } from './data'
-import { applyMultiplier, clamp, trunc } from './math'
+import {
+  applyMultiplier,
+  clamp,
+  computeAttackPower,
+  computeDefensePower,
+  halveDamagePs1,
+  mulPercent,
+  percentFactor,
+  syncFactorPs1,
+  trunc,
+} from './math'
 import {
   applySync,
   attackStatForWeapon,
@@ -204,6 +214,7 @@ export function predictAttack(
   }
 
   const rawAttackStat = attackStatForWeapon(attacker)
+  const syncFactor = syncFactorPs1(attacker.syncRate)
   const syncedAttackStat = applySync(rawAttackStat, attacker.syncRate)
 
   steps.push(step('weapon', '武器攻击力（含改造）', weaponPower, attacker.weapon.name))
@@ -241,29 +252,33 @@ export function predictAttack(
     ),
   )
 
-  const attackRaw =
-    weaponPower * weaponAdapt * (syncedAttackStat / 100) * (attacker.morale / 100) * atkCombined.multiplier
-  const attackPower =
-    edge.roundingMode === 'floor_each_step'
-      ? (() => {
-          let value = weaponPower
-          value = trunc(value * weaponAdapt)
-          value = trunc(value * (syncedAttackStat / 100))
-          value = trunc(value * (attacker.morale / 100))
-          value = trunc(value * atkCombined.multiplier)
-          return value
-        })()
-      : trunc(attackRaw)
+  const weaponAdaptPct = percentFactor(weaponAdapt)
+  const terrainAtkPct = percentFactor(atkCombined.multiplier)
+  const attackPower = computeAttackPower(
+    weaponPower,
+    weaponAdaptPct,
+    rawAttackStat,
+    syncFactor,
+    attacker.morale,
+    terrainAtkPct,
+    edge.roundingMode,
+  )
 
-  steps.push(step('attack-power', '攻击力 X', attackPower, `未取整 ${attackRaw.toFixed(4)}`))
+  steps.push(
+    step(
+      'attack-power',
+      '攻击力 X',
+      attackPower,
+      edge.roundingMode === 'ps1_spec'
+        ? `ROM 顺序 ÷100（同步系数 ${syncFactor}）`
+        : `连乘后取整；同步后攻击 ${syncedAttackStat.toFixed(2)}`,
+    ),
+  )
 
   const ironWall = defender.spirits.has('iron_wall')
   const armor = defender.armor * (ironWall ? 2 : 1)
-  const defenseRaw = armor * (defender.morale / 100) * defCombined.multiplier
-  const defensePower =
-    edge.roundingMode === 'floor_each_step'
-      ? trunc(trunc(trunc(armor) * (defender.morale / 100)) * defCombined.multiplier)
-      : trunc(defenseRaw)
+  const terrainDefPct = percentFactor(defCombined.multiplier)
+  const defensePower = computeDefensePower(armor, defender.morale, terrainDefPct, edge.roundingMode)
 
   steps.push(step('armor', '防御方装甲', armor, ironWall ? '铁壁 ×2' : undefined))
   steps.push(step('def-morale', '防御方气力', defender.morale))
@@ -277,14 +292,23 @@ export function predictAttack(
         : `机师 ${defCombined.pilot} + 机体 ${defCombined.unit} = ${defCombined.sum}`,
     ),
   )
-  steps.push(step('defense-power', '防御力 Y', defensePower, `未取整 ${defenseRaw.toFixed(4)}`))
+  steps.push(
+    step(
+      'defense-power',
+      '防御力 Y',
+      defensePower,
+      edge.roundingMode === 'ps1_spec' ? 'ROM 顺序 ÷100' : '连乘后取整',
+    ),
+  )
 
-  const terrainDamageFactor = terrainEffectsApply(defender)
-    ? (100 - defender.tile.damageReduction) / 100
-    : 1
+  const terrainDamagePct = terrainEffectsApply(defender) ? 100 - defender.tile.damageReduction : 100
+  const terrainDamageFactor = terrainDamagePct / 100
   let damage = attackPower - defensePower
   steps.push(step('raw-damage', 'X − Y', damage))
-  damage = applyMultiplier(damage, terrainDamageFactor, edge.roundingMode)
+  damage =
+    edge.roundingMode === 'ps1_spec'
+      ? mulPercent(damage, terrainDamagePct, edge.roundingMode)
+      : applyMultiplier(damage, terrainDamageFactor, edge.roundingMode)
   steps.push(
     step(
       'terrain-def',
@@ -296,11 +320,17 @@ export function predictAttack(
   steps.push(step('after-terrain', '地形修正后伤害', damage))
 
   if (attacker.trustPct > 0) {
-    damage = applyMultiplier(damage, (100 + attacker.trustPct) / 100, edge.roundingMode)
+    damage =
+      edge.roundingMode === 'ps1_spec'
+        ? mulPercent(damage, 100 + attacker.trustPct, edge.roundingMode)
+        : applyMultiplier(damage, (100 + attacker.trustPct) / 100, edge.roundingMode)
     steps.push(step('trust-atk', '攻击方信赖补正', `+${attacker.trustPct}% → ${damage}`))
   }
   if (defender.trustPct > 0) {
-    damage = applyMultiplier(damage, (100 - defender.trustPct) / 100, edge.roundingMode)
+    damage =
+      edge.roundingMode === 'ps1_spec'
+        ? mulPercent(damage, 100 - defender.trustPct, edge.roundingMode)
+        : applyMultiplier(damage, (100 - defender.trustPct) / 100, edge.roundingMode)
     steps.push(step('trust-def', '防御方信赖补正', `-${defender.trustPct}% → ${damage}`))
   }
 
@@ -356,18 +386,25 @@ export function predictAttack(
   let hitY = evadeCap.capped + defender.stats.reaction
   if (defender.action === 'evade') hitY += edge.evadeCommandBonus
   const sizeMod = systems.sizeModifiers[defender.size] ?? 1
-  const terrainHitFactor = terrainEffectsApply(defender) ? (100 - defender.tile.hitReduction) / 100 : 1
-  let hitRate = (hitX - hitY) * terrainHitFactor * sizeMod
+  const terrainHitPct = terrainEffectsApply(defender) ? 100 - defender.tile.hitReduction : 100
+  const terrainHitFactor = terrainHitPct / 100
+  const sizePct = percentFactor(sizeMod)
+  const hitDelta = hitX - hitY
+  let hitRate =
+    edge.roundingMode === 'ps1_spec'
+      ? mulPercent(mulPercent(hitDelta, terrainHitPct, edge.roundingMode), sizePct, edge.roundingMode)
+      : hitDelta * terrainHitFactor * sizeMod
   steps.push(step('hit-x', '命中侧 X', hitX.toFixed(2)))
   steps.push(step('hit-y', '回避侧 Y', hitY.toFixed(2), defender.action === 'evade' ? `回避指令 +${edge.evadeCommandBonus}` : undefined))
-  steps.push(step('size', '防御方尺寸修正', `${sizeMod * 100}%`, defender.size))
-  steps.push(step('terrain-hit', '防御方地形命中效果', `${terrainHitFactor * 100}%`))
-  steps.push(step('hit-raw', '基础命中率', hitRate.toFixed(2)))
+  steps.push(step('size', '防御方尺寸修正', `${sizePct}%`, defender.size))
+  steps.push(step('terrain-hit', '防御方地形命中效果', `${terrainHitPct}%`))
+  steps.push(step('hit-pre-clamp', '地形·尺寸倍率后', hitRate.toFixed(2), '(X−Y) 可为负，取 0 在此之后'))
+  if (hitRate < 0) hitRate = 0
 
   if (attacker.spirits.has('focus')) hitRate += 30
   if (defender.spirits.has('focus')) hitRate -= 30
   if (attacker.spirits.has('focus') || defender.spirits.has('focus')) {
-    steps.push(step('focus', '集中修正后命中率', hitRate.toFixed(2)))
+    steps.push(step('focus', '集中 +30（限界与倍率之后）', hitRate.toFixed(2)))
   }
 
   const bunshinActive =
@@ -421,8 +458,10 @@ export function predictAttack(
   )
 
   // Barrier is checked on the post-defend damage; shield suppression depends on whether a beam barrier can activate.
-  const defendFactor = defender.action === 'defend' ? 0.5 : 1
-  const previewDamage = applyMultiplier(Math.max(baseDamage, 0), defendFactor, edge.roundingMode)
+  const previewDamage =
+    defender.action === 'defend'
+      ? halveDamagePs1(Math.max(baseDamage, 0))
+      : Math.max(baseDamage, 0)
   const barrierPreview = resolveBarrier(defender, attacker, Math.max(previewDamage, 10))
 
   const shieldLevel = defender.skillLevels.shield_defense ?? 0
@@ -450,16 +489,16 @@ export function predictAttack(
   }
 
   const finalizeDamage = (raw: number, shielded: boolean): { damage: number; barrier: BarrierResult } => {
-    let value = weaponDash ? systems.terrainAdaptation.weaponDashFixedDamage : raw
+    let value = weaponDash ? systems.terrainAdaptation.weaponDashFixedDamage : trunc(raw)
+    if (value < 0) value = 0
+    if (defender.action === 'defend') value = halveDamagePs1(value)
     if (value < 10) value = 10
-    if (shielded) value = applyMultiplier(value, 0.5, edge.roundingMode)
-    if (defender.action === 'defend') value = applyMultiplier(value, 0.5, edge.roundingMode)
+    if (shielded) {
+      value = edge.roundingMode === 'ps1_spec' ? halveDamagePs1(value) : applyMultiplier(value, 0.5, edge.roundingMode)
+    }
     const barrier = resolveBarrier(defender, attacker, value)
     if (barrier.nullified) return { damage: 0, barrier }
     if (barrier.activated && barrier.reducedBy > 0) value = Math.max(0, value - barrier.reducedBy)
-    if (!barrier.nullified && value < 10 && !(barrier.activated && barrier.id === 'beam_coat')) {
-      value = 10
-    }
     return { damage: value, barrier }
   }
 
@@ -468,7 +507,13 @@ export function predictAttack(
   const normalShield = finalizeDamage(baseDamage, true)
   const critShield = finalizeDamage(critDamage, true)
 
-  steps.push(step('defend-cmd', '防御指令', defender.action === 'defend' ? '最终伤害 ×1/2（屏障判定前）' : '未选择防御'))
+  steps.push(
+    step(
+      'defend-cmd',
+      '防御指令',
+      defender.action === 'defend' ? '伤害算术右移 1 位（奇数向下取整）后再算最小 10' : '未选择防御',
+    ),
+  )
   steps.push(step('barrier', '屏障判定', normal.barrier.reason))
   steps.push(step('final-damage', '命中时最终伤害', normal.damage))
 
@@ -548,14 +593,23 @@ export function computeVerificationDamage(input: {
     input.syncRate == null
       ? input.pilotAttack
       : (input.pilotAttack / 100) * (100 + (input.syncRate - 50) / 2)
-  const attackPower = trunc(
-    input.weaponAttack *
-      input.weaponAdapt *
-      (syncAdjustedAttackStat / 100) *
-      (input.morale / 100) *
-      input.terrainAdapt,
+  const syncFactor = syncFactorPs1(input.syncRate ?? null)
+  const attackPower = computeAttackPower(
+    input.weaponAttack,
+    percentFactor(input.weaponAdapt),
+    input.pilotAttack,
+    syncFactor,
+    input.morale,
+    percentFactor(input.terrainAdapt),
+    'ps1_spec',
   )
-  const defensePower = trunc(input.armor * (input.defenderMorale / 100) * input.defenderAdapt)
-  const damage = trunc((attackPower - defensePower) * input.terrainDamageFactor)
+  const defensePower = computeDefensePower(
+    input.armor,
+    input.defenderMorale,
+    percentFactor(input.defenderAdapt),
+    'ps1_spec',
+  )
+  const terrainDamagePct = Math.round(input.terrainDamageFactor * 100)
+  const damage = mulPercent(attackPower - defensePower, terrainDamagePct, 'ps1_spec')
   return { attackPower, defensePower, damage, syncAdjustedAttackStat }
 }
