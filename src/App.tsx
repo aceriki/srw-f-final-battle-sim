@@ -249,8 +249,8 @@ export default function App() {
                     setEdge({ ...edge, roundingMode: event.target.value as EdgeCaseConfig['roundingMode'] })
                   }
                 >
-                  <option value="ps1_spec">ps1_spec（默认：连乘后取整）</option>
-                  <option value="floor_each_step">floor_each_step（每步取整）</option>
+                  <option value="ps1_spec">ps1_spec（默认：×0x51EB851F 顺序 ÷100）</option>
+                  <option value="floor_each_step">floor_each_step（每步 trunc÷100）</option>
                 </select>
               </label>
               <label className="check">
@@ -259,7 +259,7 @@ export default function App() {
                   checked={edge.limitCapIncludesSkills}
                   onChange={(event) => setEdge({ ...edge, limitCapIncludesSkills: event.target.checked })}
                 />
-                限界计入 NT / 圣战士补正（集中在限界之后以 +30% 结算）
+                限界计入 NT / 圣战士补正（集中在限界与倍率之后 ±30 命中）
               </label>
               <label className="check">
                 <input

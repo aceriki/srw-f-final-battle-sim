@@ -129,6 +129,7 @@ export interface VerificationCase {
     barrierBlocked?: boolean
     syncAdjustedAttackStat?: number
     tolerance: number
+    notes?: string
   }
 }
 

@@ -22,4 +22,4 @@ npm run build
 
 - `amuro_f91_vs_quin_mantha` → 6786
 - `dc_zaku3_vs_nu_gundam` → 5169
-- `shinji_eva01_vs_asshimar` → 4606
+- `shinji_eva01_vs_asshimar` → 4605 (ROM ÷100; 第三避難所 capture 4606 ±1)

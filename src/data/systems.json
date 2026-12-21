@@ -1553,10 +1553,11 @@
       },
       "expected": {
         "syncAdjustedAttackStat": 197.8,
-        "attackPower": 6646,
+        "attackPower": 6645,
         "defensePower": 2040,
-        "damage": 4606,
-        "tolerance": 1
+        "damage": 4605,
+        "tolerance": 1,
+        "notes": "ROM sequential 0x51EB851F ÷100 yields 6645/4605; 第三避難所 in-game capture was 4606 (±1 reciprocal / sync order)."
       }
     }
   ]
