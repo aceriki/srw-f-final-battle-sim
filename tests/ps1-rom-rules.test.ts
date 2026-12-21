@@ -2,6 +2,8 @@ import { describe, expect, it } from 'vitest'
 import { predictAttack } from '../src/engine/battle'
 import { findUnitByName, weaponsById } from '../src/engine/data'
 import {
+  applySyncToCappedStat,
+  computeAttackPower,
   div100Ps1,
   halveDamagePs1,
   mulPercent,
@@ -20,21 +22,36 @@ describe('PS1 ROM divide-by-100 (0x51EB851F)', () => {
     }
   })
 
-  it('matches verification preset attack chains (sequential ÷100, no 32-bit overflow)', () => {
-    const attack = (
-      weapon: number,
-      sync: number,
-      morale: number,
-      terrain: number,
-      pilot: number,
-    ) => {
-      let v = div100Ps1(div100Ps1(weapon * 100) * pilot)
-      v = div100Ps1(v * sync)
-      v = div100Ps1(v * morale)
-      return div100Ps1(v * terrain)
-    }
-    expect(attack(4500, 100, 100, 120, 219)).toBe(11826)
-    expect(attack(2800, syncFactorPs1(80), 100, 120, 172)).toBe(6645)
+  it('matches verification presets (weapon → sync → terrain → pilot → morale → terrain)', () => {
+    const romAttack = (weapon: number, sync: number, pilot: number, terrain: number) =>
+      computeAttackPower(weapon, 100, pilot, sync, 100, terrain, 'ps1_spec')
+    expect(romAttack(4500, 100, 219, 120)).toBe(11826)
+    expect(romAttack(2800, syncFactorPs1(80), 172, 120)).toBe(6645)
+  })
+
+  it('uses integer trunc-toward-zero sync factor (odd sync values)', () => {
+    expect(syncFactorPs1(77)).toBe(113)
+    expect(syncFactorPs1(81)).toBe(115)
+    expect(syncFactorPs1(42)).toBe(96)
+    expect(100 + (77 - 50) / 2).not.toBe(syncFactorPs1(77))
+  })
+
+  it('differs from pilot-before-sync order when both sync and weapon terrain are non-100%', () => {
+    const weapon = 3111
+    const pilot = 185
+    const sync = syncFactorPs1(77)
+    const adapt = 80
+    const morale = 110
+    const terrain = 120
+    const rom = computeAttackPower(weapon, adapt, pilot, sync, morale, terrain, 'ps1_spec')
+    let wrong = div100Ps1(weapon * adapt)
+    wrong = div100Ps1(wrong * pilot)
+    wrong = div100Ps1(wrong * sync)
+    wrong = div100Ps1(wrong * morale)
+    wrong = div100Ps1(wrong * terrain)
+    expect(rom).toBe(6866)
+    expect(wrong).toBe(6864)
+    expect(rom).not.toBe(wrong)
   })
 })
 
@@ -96,6 +113,36 @@ describe('hit rate (X−Y) through multipliers', () => {
     const preClamp = miss.prediction.steps.find((s) => s.key === 'hit-pre-clamp')
     expect(preClamp).toBeDefined()
     expect(Number(preClamp!.value)).toBeLessThan(0)
+  })
+})
+
+describe('ROM hit/evade sync after 限界', () => {
+  it('applies integer sync only to the capped 命中+运动性 term', () => {
+    const capped = 120
+    expect(applySyncToCappedStat(capped, 77, 'ps1_spec')).toBe(mulPercent(capped, 113, 'ps1_spec'))
+    expect(applySyncToCappedStat(capped, 77, 'ps1_spec')).not.toBe(
+      Math.trunc((capped / 100) * (100 + (77 - 50) / 2)),
+    )
+  })
+
+  it('adds min(反応, 限界) as a separate hit-side term in predictAttack', () => {
+    const eva = findUnitByName('エヴァ初号機', 'ally')!
+    const target = findUnitByName('ザクIII', 'enemy')!
+    const attacker = createDefaultSide(eva.id, {
+      syncRate: 77,
+      customStats: { hit: 100, reaction: 360 },
+      terrainTileId: 't_00',
+      adaptTerrain: 'land',
+    })
+    const defender = createDefaultSide(target.id, {
+      action: 'cannotCounter',
+      terrainTileId: 't_00',
+      adaptTerrain: 'land',
+    })
+    const { attacker: atkSnap, prediction } = predictAttack(attacker, defender, DEFAULT_EDGE_CASES)
+    expect(prediction.steps.find((s) => s.key === 'reaction-hit')?.value).toBe(
+      String(Math.min(360, atkSnap.limit)),
+    )
   })
 })
 

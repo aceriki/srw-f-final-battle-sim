@@ -26,10 +26,23 @@ export function div100Ps1(value: number): number {
   return hi >> 5
 }
 
-/** EVA sync numerator applied before ÷100 steps (100 + (sync − 50) / 2). */
+/** ROM 0x8007d190: 100 + trunc_toward_zero((sync − 50) / 2); always an integer. */
 export function syncFactorPs1(syncRate: number | null): number {
   if (syncRate == null) return 100
-  return 100 + (syncRate - 50) / 2
+  return 100 + Math.trunc((syncRate - 50) / 2)
+}
+
+/** Apply integer EVA sync to an already 限界-capped hit/回避+运动性 term (÷100 with sync factor). */
+export function applySyncToCappedStat(
+  cappedStat: number,
+  syncRate: number | null,
+  mode: RoundingMode,
+): number {
+  if (syncRate == null) return Math.trunc(cappedStat)
+  if (mode !== 'ps1_spec') {
+    return Math.trunc((cappedStat / 100) * syncFactorPs1(syncRate))
+  }
+  return mulPercent(cappedStat, syncFactorPs1(syncRate), mode)
 }
 
 export function percentFactor(value: number): number {
@@ -51,8 +64,8 @@ export function mulPercent(value: number, percent: number, mode: RoundingMode): 
 }
 
 /**
- * Attack power: ÷100 after weapon×武器适应×机师攻击，再对 (同步×气力×地形%) 连乘结果 ÷100 两次。
- * Defense power: armor×气力×地形% 后 ÷100 两次。Matches SLPS-019.24 damage routine clustering.
+ * SLPS-019.24 0x8007CD70: weapon ATK (incl. upgrades) → sync → weapon terrain % → pilot ATK → morale → terrain adapt %.
+ * Each multiply followed by ÷100 (fixed-point in ps1_spec).
  */
 export function computeAttackPower(
   weapon: number,
@@ -65,16 +78,16 @@ export function computeAttackPower(
 ): number {
   if (mode === 'floor_each_step') {
     let value = weapon
+    value = trunc(value * (syncFactor / 100))
     value = trunc(value * (weaponAdaptPct / 100))
     value = trunc(value * pilotAttack)
-    value = trunc(value * (syncFactor / 100))
     value = trunc(value * (morale / 100))
     value = trunc(value * (terrainPct / 100))
     return value
   }
-  let value = divideBy100(weapon * weaponAdaptPct, mode)
+  let value = divideBy100(weapon * syncFactor, mode)
+  value = divideBy100(value * weaponAdaptPct, mode)
   value = divideBy100(value * pilotAttack, mode)
-  value = divideBy100(value * syncFactor, mode)
   value = divideBy100(value * morale, mode)
   value = divideBy100(value * terrainPct, mode)
   return Math.trunc(value)

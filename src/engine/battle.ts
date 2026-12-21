@@ -1,6 +1,7 @@
 import { systems } from './data'
 import {
   applyMultiplier,
+  applySyncToCappedStat,
   clamp,
   computeAttackPower,
   computeDefensePower,
@@ -88,6 +89,24 @@ function effectiveLimitCap(
   const rawBase = baseStat + mobility
   const cappedBase = Math.min(rawBase, limit)
   return { raw: rawBase + skillBonus, capped: cappedBase + skillBonus }
+}
+
+/** 0x8007c9f0..: min(命中/回避+运动性[+技能],限界) → 整数同步 → +min(反応,限界). */
+function romHitEvadeTerms(
+  snapshot: CombatSnapshot,
+  primaryStat: number,
+  skillBonus: number,
+  edge: EdgeCaseConfig,
+): { mobilitySynced: number; reactionCapped: number; limitRaw: number } {
+  const limit = snapshot.limit
+  const raw = primaryStat + snapshot.mobility + (edge.limitCapIncludesSkills ? skillBonus : 0)
+  const limited = Math.min(raw, limit)
+  let mobilitySynced = applySyncToCappedStat(limited, snapshot.syncRate, edge.roundingMode)
+  if (!edge.limitCapIncludesSkills) {
+    mobilitySynced += skillBonus
+  }
+  const reactionCapped = Math.min(snapshot.stats.reaction, limit)
+  return { mobilitySynced, reactionCapped, limitRaw: raw }
 }
 
 function bunshinAllowed(action: DefenderAction, edge: EdgeCaseConfig): boolean {
@@ -236,7 +255,7 @@ export function predictAttack(
         'sync',
         '同步率修正后攻击力',
         syncedAttackStat.toFixed(2),
-        `(${rawAttackStat}/100)×{100+(${attacker.syncRate}-50)/2}`,
+        `网站小数式；伤害/命中 ROM 用整数同步系数 ${syncFactorPs1(attacker.syncRate)}`,
       ),
     )
   }
@@ -270,8 +289,8 @@ export function predictAttack(
       '攻击力 X',
       attackPower,
       edge.roundingMode === 'ps1_spec'
-        ? `ROM 顺序 ÷100（同步系数 ${syncFactor}）`
-        : `连乘后取整；同步后攻击 ${syncedAttackStat.toFixed(2)}`,
+        ? `ROM：武器→同步${syncFactor}→武器地形→机师→气力→地形`
+        : `连乘后取整；网站式同步后攻击 ${syncedAttackStat.toFixed(2)}`,
     ),
   )
 
@@ -357,33 +376,64 @@ export function predictAttack(
   const defEvadeSkill =
     defNtBonus.evade + defAura.evade + (defender.potentialActive ? 10 : 0)
 
-  const syncedHit = applySync(atkHit + (edge.limitCapIncludesSkills ? atkHitSkill : 0), attacker.syncRate)
-  const syncedEvade = applySync(defEvade + (edge.limitCapIncludesSkills ? defEvadeSkill : 0), defender.syncRate)
-  const hitBaseForCap = edge.limitCapIncludesSkills ? syncedHit : applySync(atkHit, attacker.syncRate)
-  const evadeBaseForCap = edge.limitCapIncludesSkills ? syncedEvade : applySync(defEvade, defender.syncRate)
-  const hitSkillOutside = edge.limitCapIncludesSkills ? 0 : applySync(atkHitSkill, attacker.syncRate)
-  const evadeSkillOutside = edge.limitCapIncludesSkills ? 0 : applySync(defEvadeSkill, defender.syncRate)
+  let hitX: number
+  let hitY: number
 
-  const hitCap = effectiveLimitCap(
-    hitBaseForCap,
-    hitSkillOutside,
-    attacker.mobility,
-    attacker.limit,
-    edge.limitCapIncludesSkills,
-  )
-  const evadeCap = effectiveLimitCap(
-    evadeBaseForCap,
-    evadeSkillOutside,
-    defender.mobility,
-    defender.limit,
-    edge.limitCapIncludesSkills,
-  )
-
-  steps.push(step('limit-hit', '限界后 命中+运动性', hitCap.capped, `原值 ${hitCap.raw} / 限界 ${attacker.limit}`))
-  steps.push(step('limit-evade', '限界后 回避+运动性', evadeCap.capped, `原值 ${evadeCap.raw} / 限界 ${defender.limit}`))
-
-  let hitX = hitCap.capped + attacker.stats.reaction + attacker.weapon.hitMod + 100
-  let hitY = evadeCap.capped + defender.stats.reaction
+  if (edge.roundingMode === 'ps1_spec') {
+    const atkTerms = romHitEvadeTerms(attacker, atkHit, atkHitSkill, edge)
+    const defTerms = romHitEvadeTerms(defender, defEvade, defEvadeSkill, edge)
+    steps.push(
+      step(
+        'limit-hit',
+        '限界后 命中+运动性',
+        Math.min(atkTerms.limitRaw, attacker.limit),
+        `原值 ${atkTerms.limitRaw} / 限界 ${attacker.limit}${
+          attacker.syncRate != null ? ` → 同步×${syncFactorPs1(attacker.syncRate)}/100` : ''
+        } → ${atkTerms.mobilitySynced}`,
+      ),
+    )
+    steps.push(
+      step(
+        'limit-evade',
+        '限界后 回避+运动性',
+        Math.min(defTerms.limitRaw, defender.limit),
+        `原值 ${defTerms.limitRaw} / 限界 ${defender.limit}${
+          defender.syncRate != null ? ` → 同步×${syncFactorPs1(defender.syncRate)}/100` : ''
+        } → ${defTerms.mobilitySynced}`,
+      ),
+    )
+    steps.push(
+      step('reaction-hit', '攻击方 反応（限界内）', atkTerms.reactionCapped),
+      step('reaction-evade', '防御方 反応（限界内）', defTerms.reactionCapped),
+    )
+    hitX = atkTerms.mobilitySynced + atkTerms.reactionCapped + attacker.weapon.hitMod + 100
+    hitY = defTerms.mobilitySynced + defTerms.reactionCapped
+  } else {
+    const syncedHit = applySync(atkHit + (edge.limitCapIncludesSkills ? atkHitSkill : 0), attacker.syncRate)
+    const syncedEvade = applySync(defEvade + (edge.limitCapIncludesSkills ? defEvadeSkill : 0), defender.syncRate)
+    const hitBaseForCap = edge.limitCapIncludesSkills ? syncedHit : applySync(atkHit, attacker.syncRate)
+    const evadeBaseForCap = edge.limitCapIncludesSkills ? syncedEvade : applySync(defEvade, defender.syncRate)
+    const hitSkillOutside = edge.limitCapIncludesSkills ? 0 : applySync(atkHitSkill, attacker.syncRate)
+    const evadeSkillOutside = edge.limitCapIncludesSkills ? 0 : applySync(defEvadeSkill, defender.syncRate)
+    const hitCap = effectiveLimitCap(
+      hitBaseForCap,
+      hitSkillOutside,
+      attacker.mobility,
+      attacker.limit,
+      edge.limitCapIncludesSkills,
+    )
+    const evadeCap = effectiveLimitCap(
+      evadeBaseForCap,
+      evadeSkillOutside,
+      defender.mobility,
+      defender.limit,
+      edge.limitCapIncludesSkills,
+    )
+    steps.push(step('limit-hit', '限界后 命中+运动性', hitCap.capped, `原值 ${hitCap.raw} / 限界 ${attacker.limit}`))
+    steps.push(step('limit-evade', '限界后 回避+运动性', evadeCap.capped, `原值 ${evadeCap.raw} / 限界 ${defender.limit}`))
+    hitX = hitCap.capped + attacker.stats.reaction + attacker.weapon.hitMod + 100
+    hitY = evadeCap.capped + defender.stats.reaction
+  }
   if (defender.action === 'evade') hitY += edge.evadeCommandBonus
   const sizeMod = systems.sizeModifiers[defender.size] ?? 1
   const terrainHitPct = terrainEffectsApply(defender) ? 100 - defender.tile.hitReduction : 100
